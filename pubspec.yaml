@@ -1,0 +1,82 @@
+name: danzas_cusco_ar
+description: "Aplicativo móvil con Realidad Aumentada y Geolocalización para visualizar las Danzas Folclóricas Tradicionales de la Región Cusco"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.6.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # Mapa interactivo (OpenStreetMap, sin API key)
+  flutter_map: ^7.0.2
+  latlong2: ^0.9.1
+
+  # Geolocalización
+  geolocator: ^13.0.2
+
+  # Visor 3D con soporte AR nativo (Google Scene Viewer / ARCore)
+  model_viewer_plus: ^1.8.0
+
+  # Cámara para Escáner AR estilo Pokémon GO
+  camera: ^0.11.0
+
+  # Brújula del dispositivo — orienta el avatar 3D flotante hacia la
+  # ubicación real de la danza (efecto Pokémon GO)
+  flutter_compass: ^0.8.1
+
+  # Permisos de cámara y ubicación
+  permission_handler: ^11.3.1
+
+  # Gestión de estado — Clean Architecture + BLoC
+  flutter_bloc: ^8.1.6
+  equatable: ^2.0.5
+  get_it: ^7.7.0
+
+  # UI
+  google_fonts: ^6.2.1
+  cached_network_image: ^3.4.1
+  flutter_cache_manager: ^3.4.1
+  carousel_slider: ^5.0.0
+  smooth_page_indicator: ^1.2.0+3
+  url_launcher: ^6.3.1
+
+  # Audioguía — TTS en español + reproducción de grabaciones (quechua)
+  flutter_tts: ^4.2.5
+  audioplayers: ^6.8.1
+  http: ^1.6.0
+
+  # Consumo del servicio Danzas_RA_GE.WebApi — caché en disco de modelos
+  # 3D y audio descargados desde GET /api/Multimedia/Archivo/{id}
+  path_provider: ^2.1.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.14.3
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/config/
+    - assets/images/
+    - assets/icon/
+    # Lato empaquetada (google_fonts la toma de aquí; no se descarga)
+    - assets/fonts/
+
+# Ícono de la app: `dart run flutter_launcher_icons`
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: assets/icon/app_icon.png
+  adaptive_icon_background: "#2B1466"
+  adaptive_icon_foreground: assets/icon/app_icon.png
+  adaptive_icon_foreground_inset: 10
+  remove_alpha_ios: true
+  background_color_ios: "#2B1466"

@@ -1,0 +1,352 @@
+fecha_hora,sesion,modo,so,escenario,objeto,condicion,resultado,valor_ms,extra
+2026-12-06T21:08:55.793200,20261206-210855,release,android BP2A.250605.031.A3,sesion_inicio,,,ok,,
+2026-12-06T21:08:55.993934,20261206-210855,release,android BP2A.250605.031.A3,catalogo_datos,disco,primera,ok,190.820,6 danzas
+2026-12-06T21:08:56.015796,20261206-210855,release,android BP2A.250605.031.A3,catalogo_datos,cache_memoria,primera,ok,0.000,6 danzas
+2026-12-06T21:08:56.042582,20261206-210855,release,android BP2A.250605.031.A3,catalogo_ui,primer_cuadro_con_datos,primera,ok,43.931,6 danzas
+2026-12-06T21:08:56.838347,20261206-210855,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Distrito/Listar,primera,ok,843.892,HTTP 200; 6115 B
+2026-12-06T21:08:56.838778,20261206-210855,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Multimedia/Listar,primera,ok,844.391,HTTP 200; 5952 B
+2026-12-06T21:08:56.839007,20261206-210855,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Categoria/Listar,primera,ok,844.619,HTTP 200; 512 B
+2026-12-06T21:08:56.839249,20261206-210855,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Ubicacion/Listar,primera,ok,844.873,HTTP 200; 1716 B
+2026-12-06T21:08:56.977843,20261206-210855,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Danza/Listar,primera,ok,983.804,HTTP 200; 24786 B
+2026-12-06T21:08:56.983127,20261206-210855,release,android BP2A.250605.031.A3,catalogo_datos,remoto_segundo_plano,primera,ok,989.101,6 danzas
+2026-12-06T21:09:03.686190,20261206-210903,release,android BP2A.250605.031.A3,sesion_inicio,,,ok,,
+2026-12-06T21:09:03.824239,20261206-210903,release,android BP2A.250605.031.A3,catalogo_datos,disco,primera,ok,131.392,6 danzas
+2026-12-06T21:09:03.853561,20261206-210903,release,android BP2A.250605.031.A3,catalogo_datos,cache_memoria,primera,ok,0.000,6 danzas
+2026-12-06T21:09:03.908557,20261206-210903,release,android BP2A.250605.031.A3,catalogo_ui,primer_cuadro_con_datos,primera,ok,71.079,6 danzas
+2026-12-06T21:09:04.527531,20261206-210903,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Distrito/Listar,primera,ok,702.751,HTTP 200; 6115 B
+2026-12-06T21:09:04.527962,20261206-210903,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Ubicacion/Listar,primera,ok,703.352,HTTP 200; 1716 B
+2026-12-06T21:09:04.548637,20261206-210903,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Multimedia/Listar,primera,ok,723.844,HTTP 200; 5952 B
+2026-12-06T21:09:04.592016,20261206-210903,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Categoria/Listar,primera,ok,767.307,HTTP 200; 512 B
+2026-12-06T21:09:04.862329,20261206-210903,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Danza/Listar,primera,ok,1037.983,HTTP 200; 24786 B
+2026-12-06T21:09:04.865395,20261206-210903,release,android BP2A.250605.031.A3,catalogo_datos,remoto_segundo_plano,primera,ok,1041.068,6 danzas
+2026-12-06T21:09:11.537255,20261206-210911,release,android BP2A.250605.031.A3,sesion_inicio,,,ok,,
+2026-12-06T21:09:11.598216,20261206-210911,release,android BP2A.250605.031.A3,catalogo_datos,disco,primera,ok,54.971,6 danzas
+2026-12-06T21:09:11.708066,20261206-210911,release,android BP2A.250605.031.A3,catalogo_datos,cache_memoria,primera,ok,0.000,6 danzas
+2026-12-06T21:09:11.771311,20261206-210911,release,android BP2A.250605.031.A3,catalogo_ui,primer_cuadro_con_datos,primera,ok,80.247,6 danzas
+2026-12-06T21:09:12.482929,20261206-210911,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Ubicacion/Listar,primera,ok,884.253,HTTP 200; 1716 B
+2026-12-06T21:09:12.483385,20261206-210911,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Categoria/Listar,primera,ok,884.653,HTTP 200; 512 B
+2026-12-06T21:09:12.483881,20261206-210911,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Danza/Listar,primera,ok,885.553,HTTP 200; 24786 B
+2026-12-06T21:09:12.484527,20261206-210911,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Distrito/Listar,primera,ok,885.797,HTTP 200; 6115 B
+2026-12-06T21:09:12.484891,20261206-210911,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Multimedia/Listar,primera,ok,886.212,HTTP 200; 5952 B
+2026-12-06T21:09:12.489565,20261206-210911,release,android BP2A.250605.031.A3,catalogo_datos,remoto_segundo_plano,primera,ok,891.243,6 danzas
+2026-12-06T21:09:19.394818,20261206-210919,release,android BP2A.250605.031.A3,sesion_inicio,,,ok,,
+2026-12-06T21:09:19.531170,20261206-210919,release,android BP2A.250605.031.A3,catalogo_datos,disco,primera,ok,52.513,6 danzas
+2026-12-06T21:09:19.582304,20261206-210919,release,android BP2A.250605.031.A3,catalogo_datos,cache_memoria,primera,ok,0.000,6 danzas
+2026-12-06T21:09:19.620855,20261206-210919,release,android BP2A.250605.031.A3,catalogo_ui,primer_cuadro_con_datos,primera,ok,67.063,6 danzas
+2026-12-06T21:09:20.422339,20261206-210919,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Categoria/Listar,primera,ok,890.648,HTTP 200; 512 B
+2026-12-06T21:09:20.462085,20261206-210919,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Multimedia/Listar,primera,ok,930.425,HTTP 200; 5952 B
+2026-12-06T21:09:20.462422,20261206-210919,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Ubicacion/Listar,primera,ok,930.831,HTTP 200; 1716 B
+2026-12-06T21:09:20.463361,20261206-210919,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Distrito/Listar,primera,ok,931.591,HTTP 200; 6115 B
+2026-12-06T21:09:20.752489,20261206-210919,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Danza/Listar,primera,ok,1221.070,HTTP 200; 24786 B
+2026-12-06T21:09:20.763012,20261206-210919,release,android BP2A.250605.031.A3,catalogo_datos,remoto_segundo_plano,primera,ok,1231.702,6 danzas
+2026-12-06T21:09:27.240179,20261206-210927,release,android BP2A.250605.031.A3,sesion_inicio,,,ok,,
+2026-12-06T21:09:27.378780,20261206-210927,release,android BP2A.250605.031.A3,catalogo_datos,disco,primera,ok,130.830,6 danzas
+2026-12-06T21:09:27.410809,20261206-210927,release,android BP2A.250605.031.A3,catalogo_datos,cache_memoria,primera,ok,0.000,6 danzas
+2026-12-06T21:09:27.475981,20261206-210927,release,android BP2A.250605.031.A3,catalogo_ui,primer_cuadro_con_datos,primera,ok,81.551,6 danzas
+2026-12-06T21:09:28.134203,20261206-210927,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Ubicacion/Listar,primera,ok,755.043,HTTP 200; 1716 B
+2026-12-06T21:09:28.145196,20261206-210927,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Distrito/Listar,primera,ok,765.903,HTTP 200; 6115 B
+2026-12-06T21:09:28.149295,20261206-210927,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Multimedia/Listar,primera,ok,770.111,HTTP 200; 5952 B
+2026-12-06T21:09:28.198300,20261206-210927,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Categoria/Listar,primera,ok,819.092,HTTP 200; 512 B
+2026-12-06T21:09:28.310234,20261206-210927,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Danza/Listar,primera,ok,931.343,HTTP 200; 24786 B
+2026-12-06T21:09:28.315119,20261206-210927,release,android BP2A.250605.031.A3,catalogo_datos,remoto_segundo_plano,primera,ok,936.260,6 danzas
+2026-12-06T21:09:35.144171,20261206-210935,release,android BP2A.250605.031.A3,sesion_inicio,,,ok,,
+2026-12-06T21:09:35.283316,20261206-210935,release,android BP2A.250605.031.A3,catalogo_datos,disco,primera,ok,52.531,6 danzas
+2026-12-06T21:09:35.332405,20261206-210935,release,android BP2A.250605.031.A3,catalogo_datos,cache_memoria,primera,ok,0.000,6 danzas
+2026-12-06T21:09:35.385470,20261206-210935,release,android BP2A.250605.031.A3,catalogo_ui,primer_cuadro_con_datos,primera,ok,86.127,6 danzas
+2026-12-06T21:09:36.041138,20261206-210935,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Distrito/Listar,primera,ok,757.316,HTTP 200; 6115 B
+2026-12-06T21:09:36.053133,20261206-210935,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Categoria/Listar,primera,ok,769.378,HTTP 200; 512 B
+2026-12-06T21:09:36.070508,20261206-210935,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Multimedia/Listar,primera,ok,786.779,HTTP 200; 5952 B
+2026-12-06T21:09:36.071075,20261206-210935,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Ubicacion/Listar,primera,ok,787.400,HTTP 200; 1716 B
+2026-12-06T21:09:36.197568,20261206-210935,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Danza/Listar,primera,ok,914.136,HTTP 200; 24786 B
+2026-12-06T21:09:36.202619,20261206-210935,release,android BP2A.250605.031.A3,catalogo_datos,remoto_segundo_plano,primera,ok,919.229,6 danzas
+2026-12-06T21:09:39.746026,20261206-210935,release,android BP2A.250605.031.A3,descarga_multimedia,quellocanchi_12.mp3,primera,ok,1914.741,HTTP 200; 1183869 B
+2026-12-06T21:09:43.087740,20261206-210943,release,android BP2A.250605.031.A3,sesion_inicio,,,ok,,
+2026-12-06T21:09:43.146745,20261206-210943,release,android BP2A.250605.031.A3,catalogo_datos,disco,primera,ok,53.036,6 danzas
+2026-12-06T21:09:43.167739,20261206-210943,release,android BP2A.250605.031.A3,catalogo_datos,cache_memoria,primera,ok,0.000,6 danzas
+2026-12-06T21:09:43.290997,20261206-210943,release,android BP2A.250605.031.A3,catalogo_ui,primer_cuadro_con_datos,primera,ok,139.411,6 danzas
+2026-12-06T21:09:44.062105,20261206-210943,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Categoria/Listar,primera,ok,914.830,HTTP 200; 512 B
+2026-12-06T21:09:44.062475,20261206-210943,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Multimedia/Listar,primera,ok,915.287,HTTP 200; 5952 B
+2026-12-06T21:09:44.132002,20261206-210943,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Ubicacion/Listar,primera,ok,984.836,HTTP 200; 1716 B
+2026-12-06T21:09:44.132329,20261206-210943,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Distrito/Listar,primera,ok,985.091,HTTP 200; 6115 B
+2026-12-06T21:09:44.257083,20261206-210943,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Danza/Listar,primera,ok,1110.215,HTTP 200; 24786 B
+2026-12-06T21:09:44.262003,20261206-210943,release,android BP2A.250605.031.A3,catalogo_datos,remoto_segundo_plano,primera,ok,1115.153,6 danzas
+2026-12-06T21:09:51.050074,20261206-210951,release,android BP2A.250605.031.A3,sesion_inicio,,,ok,,
+2026-12-06T21:09:51.189564,20261206-210951,release,android BP2A.250605.031.A3,catalogo_datos,disco,primera,ok,55.030,6 danzas
+2026-12-06T21:09:51.210303,20261206-210951,release,android BP2A.250605.031.A3,catalogo_datos,cache_memoria,primera,ok,0.000,6 danzas
+2026-12-06T21:09:51.281006,20261206-210951,release,android BP2A.250605.031.A3,catalogo_ui,primer_cuadro_con_datos,primera,ok,87.341,6 danzas
+2026-12-06T21:09:52.019115,20261206-210951,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Categoria/Listar,primera,ok,829.086,HTTP 200; 512 B
+2026-12-06T21:09:52.066078,20261206-210951,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Ubicacion/Listar,primera,ok,876.136,HTTP 200; 1716 B
+2026-12-06T21:09:52.066402,20261206-210951,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Multimedia/Listar,primera,ok,876.436,HTTP 200; 5952 B
+2026-12-06T21:09:52.076219,20261206-210951,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Distrito/Listar,primera,ok,886.163,HTTP 200; 6115 B
+2026-12-06T21:09:52.190600,20261206-210951,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Danza/Listar,primera,ok,1000.930,HTTP 200; 24786 B
+2026-12-06T21:09:52.195082,20261206-210951,release,android BP2A.250605.031.A3,catalogo_datos,remoto_segundo_plano,primera,ok,1005.432,6 danzas
+2026-12-06T21:09:58.954158,20261206-210958,release,android BP2A.250605.031.A3,sesion_inicio,,,ok,,
+2026-12-06T21:09:59.098752,20261206-210958,release,android BP2A.250605.031.A3,catalogo_datos,disco,primera,ok,55.959,6 danzas
+2026-12-06T21:09:59.121133,20261206-210958,release,android BP2A.250605.031.A3,catalogo_datos,cache_memoria,primera,ok,0.000,6 danzas
+2026-12-06T21:09:59.178122,20261206-210958,release,android BP2A.250605.031.A3,catalogo_ui,primer_cuadro_con_datos,primera,ok,73.336,6 danzas
+2026-12-06T21:09:59.835529,20261206-210958,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Ubicacion/Listar,primera,ok,736.310,HTTP 200; 1716 B
+2026-12-06T21:09:59.835869,20261206-210958,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Categoria/Listar,primera,ok,736.576,HTTP 200; 512 B
+2026-12-06T21:09:59.879911,20261206-210958,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Multimedia/Listar,primera,ok,780.663,HTTP 200; 5952 B
+2026-12-06T21:09:59.898443,20261206-210958,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Distrito/Listar,primera,ok,799.132,HTTP 200; 6115 B
+2026-12-06T21:10:00.004537,20261206-210958,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Danza/Listar,primera,ok,905.666,HTTP 200; 24786 B
+2026-12-06T21:10:00.010495,20261206-210958,release,android BP2A.250605.031.A3,catalogo_datos,remoto_segundo_plano,primera,ok,911.650,6 danzas
+2026-12-06T21:10:06.804086,20261206-211006,release,android BP2A.250605.031.A3,sesion_inicio,,,ok,,
+2026-12-06T21:10:06.943574,20261206-211006,release,android BP2A.250605.031.A3,catalogo_datos,disco,primera,ok,53.178,6 danzas
+2026-12-06T21:10:06.993402,20261206-211006,release,android BP2A.250605.031.A3,catalogo_datos,cache_memoria,primera,ok,0.001,6 danzas
+2026-12-06T21:10:07.033885,20261206-211006,release,android BP2A.250605.031.A3,catalogo_ui,primer_cuadro_con_datos,primera,ok,76.200,6 danzas
+2026-12-06T21:10:07.813912,20261206-211006,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Categoria/Listar,primera,ok,869.911,HTTP 200; 512 B
+2026-12-06T21:10:07.815244,20261206-211006,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Distrito/Listar,primera,ok,871.179,HTTP 200; 6115 B
+2026-12-06T21:10:07.815895,20261206-211006,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Multimedia/Listar,primera,ok,871.931,HTTP 200; 5952 B
+2026-12-06T21:10:07.821,20261206-211006,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Ubicacion/Listar,primera,ok,877.059,HTTP 200; 1716 B
+2026-12-06T21:10:07.906803,20261206-211006,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Danza/Listar,primera,ok,963.129,HTTP 200; 24786 B
+2026-12-06T21:10:07.911394,20261206-211006,release,android BP2A.250605.031.A3,catalogo_datos,remoto_segundo_plano,primera,ok,967.730,6 danzas
+2026-12-06T21:10:14.643888,20261206-211014,release,android BP2A.250605.031.A3,sesion_inicio,,,ok,,
+2026-12-06T21:10:14.793610,20261206-211014,release,android BP2A.250605.031.A3,catalogo_datos,disco,primera,ok,61.707,6 danzas
+2026-12-06T21:10:14.854100,20261206-211014,release,android BP2A.250605.031.A3,catalogo_datos,cache_memoria,primera,ok,0.000,6 danzas
+2026-12-06T21:10:14.914802,20261206-211014,release,android BP2A.250605.031.A3,catalogo_ui,primer_cuadro_con_datos,primera,ok,89.658,6 danzas
+2026-12-06T21:10:15.551023,20261206-211014,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Ubicacion/Listar,primera,ok,756.892,HTTP 200; 1716 B
+2026-12-06T21:10:15.555052,20261206-211014,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Distrito/Listar,primera,ok,760.791,HTTP 200; 6115 B
+2026-12-06T21:10:15.555905,20261206-211014,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Categoria/Listar,primera,ok,761.697,HTTP 200; 512 B
+2026-12-06T21:10:15.565423,20261206-211014,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Multimedia/Listar,primera,ok,771.229,HTTP 200; 5952 B
+2026-12-06T21:10:15.662451,20261206-211014,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Danza/Listar,primera,ok,868.724,HTTP 200; 24786 B
+2026-12-06T21:10:15.667442,20261206-211014,release,android BP2A.250605.031.A3,catalogo_datos,remoto_segundo_plano,primera,ok,873.736,6 danzas
+2026-12-06T21:10:22.586697,20261206-211022,release,android BP2A.250605.031.A3,sesion_inicio,,,ok,,
+2026-12-06T21:10:22.733097,20261206-211022,release,android BP2A.250605.031.A3,catalogo_datos,disco,primera,ok,61.752,6 danzas
+2026-12-06T21:10:22.761736,20261206-211022,release,android BP2A.250605.031.A3,catalogo_datos,cache_memoria,primera,ok,0.001,6 danzas
+2026-12-06T21:10:22.822458,20261206-211022,release,android BP2A.250605.031.A3,catalogo_ui,primer_cuadro_con_datos,primera,ok,80.094,6 danzas
+2026-12-06T21:10:23.388455,20261206-211022,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Ubicacion/Listar,primera,ok,654.850,HTTP 200; 1716 B
+2026-12-06T21:10:23.451387,20261206-211022,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Categoria/Listar,primera,ok,717.712,HTTP 200; 512 B
+2026-12-06T21:10:23.486876,20261206-211022,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Multimedia/Listar,primera,ok,753.235,HTTP 200; 5952 B
+2026-12-06T21:10:23.497910,20261206-211022,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Distrito/Listar,primera,ok,764.210,HTTP 200; 6115 B
+2026-12-06T21:10:23.571674,20261206-211022,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Danza/Listar,primera,ok,838.465,HTTP 200; 24786 B
+2026-12-06T21:10:23.577952,20261206-211022,release,android BP2A.250605.031.A3,catalogo_datos,remoto_segundo_plano,primera,ok,844.766,6 danzas
+2026-12-06T21:10:30.454195,20261206-211030,release,android BP2A.250605.031.A3,sesion_inicio,,,ok,,
+2026-12-06T21:10:30.595769,20261206-211030,release,android BP2A.250605.031.A3,catalogo_datos,disco,primera,ok,54.766,6 danzas
+2026-12-06T21:10:30.657190,20261206-211030,release,android BP2A.250605.031.A3,catalogo_datos,cache_memoria,primera,ok,0.000,6 danzas
+2026-12-06T21:10:30.707877,20261206-211030,release,android BP2A.250605.031.A3,catalogo_ui,primer_cuadro_con_datos,primera,ok,89.687,6 danzas
+2026-12-06T21:10:31.227506,20261206-211030,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Categoria/Listar,primera,ok,631.278,HTTP 200; 512 B
+2026-12-06T21:10:31.252288,20261206-211030,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Multimedia/Listar,primera,ok,656.139,HTTP 200; 5952 B
+2026-12-06T21:10:31.310495,20261206-211030,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Distrito/Listar,primera,ok,714.249,HTTP 200; 6115 B
+2026-12-06T21:10:31.315080,20261206-211030,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Ubicacion/Listar,primera,ok,718.958,HTTP 200; 1716 B
+2026-12-06T21:10:31.465052,20261206-211030,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Danza/Listar,primera,ok,869.179,HTTP 200; 24786 B
+2026-12-06T21:10:31.472279,20261206-211030,release,android BP2A.250605.031.A3,catalogo_datos,remoto_segundo_plano,primera,ok,876.426,6 danzas
+2026-12-06T21:10:38.319908,20261206-211038,release,android BP2A.250605.031.A3,sesion_inicio,,,ok,,
+2026-12-06T21:10:38.377602,20261206-211038,release,android BP2A.250605.031.A3,catalogo_datos,disco,primera,ok,51.606,6 danzas
+2026-12-06T21:10:38.483056,20261206-211038,release,android BP2A.250605.031.A3,catalogo_datos,cache_memoria,primera,ok,0.000,6 danzas
+2026-12-06T21:10:38.509089,20261206-211038,release,android BP2A.250605.031.A3,catalogo_ui,primer_cuadro_con_datos,primera,ok,43.580,6 danzas
+2026-12-06T21:10:39.175559,20261206-211038,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Categoria/Listar,primera,ok,797.446,HTTP 200; 512 B
+2026-12-06T21:10:39.192268,20261206-211038,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Multimedia/Listar,primera,ok,814.174,HTTP 200; 5952 B
+2026-12-06T21:10:39.196294,20261206-211038,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Distrito/Listar,primera,ok,818.184,HTTP 200; 6115 B
+2026-12-06T21:10:39.216986,20261206-211038,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Ubicacion/Listar,primera,ok,838.964,HTTP 200; 1716 B
+2026-12-06T21:10:39.343269,20261206-211038,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Danza/Listar,primera,ok,965.546,HTTP 200; 24786 B
+2026-12-06T21:10:39.348113,20261206-211038,release,android BP2A.250605.031.A3,catalogo_datos,remoto_segundo_plano,primera,ok,970.406,6 danzas
+2026-12-06T21:10:46.182768,20261206-211046,release,android BP2A.250605.031.A3,sesion_inicio,,,ok,,
+2026-12-06T21:10:46.327077,20261206-211046,release,android BP2A.250605.031.A3,catalogo_datos,disco,primera,ok,58.329,6 danzas
+2026-12-06T21:10:46.375035,20261206-211046,release,android BP2A.250605.031.A3,catalogo_datos,cache_memoria,primera,ok,0.000,6 danzas
+2026-12-06T21:10:46.423041,20261206-211046,release,android BP2A.250605.031.A3,catalogo_ui,primer_cuadro_con_datos,primera,ok,76.332,6 danzas
+2026-12-06T21:10:47.195806,20261206-211046,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Categoria/Listar,primera,ok,868.280,HTTP 200; 512 B
+2026-12-06T21:10:47.196264,20261206-211046,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Multimedia/Listar,primera,ok,868.757,HTTP 200; 5952 B
+2026-12-06T21:10:47.340631,20261206-211046,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Distrito/Listar,primera,ok,1013.057,HTTP 200; 6115 B
+2026-12-06T21:10:47.341612,20261206-211046,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Ubicacion/Listar,primera,ok,1014.141,HTTP 200; 1716 B
+2026-12-06T21:10:47.344573,20261206-211046,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Danza/Listar,primera,ok,1017.383,HTTP 200; 24786 B
+2026-12-06T21:10:47.348306,20261206-211046,release,android BP2A.250605.031.A3,catalogo_datos,remoto_segundo_plano,primera,ok,1021.140,6 danzas
+2026-12-06T21:10:54.035323,20261206-211054,release,android BP2A.250605.031.A3,sesion_inicio,,,ok,,
+2026-12-06T21:10:54.174862,20261206-211054,release,android BP2A.250605.031.A3,catalogo_datos,disco,primera,ok,133.492,6 danzas
+2026-12-06T21:10:54.197910,20261206-211054,release,android BP2A.250605.031.A3,catalogo_datos,cache_memoria,primera,ok,0.000,6 danzas
+2026-12-06T21:10:54.231133,20261206-211054,release,android BP2A.250605.031.A3,catalogo_ui,primer_cuadro_con_datos,primera,ok,49.267,6 danzas
+2026-12-06T21:10:54.930694,20261206-211054,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Categoria/Listar,primera,ok,755.365,HTTP 200; 512 B
+2026-12-06T21:10:54.987634,20261206-211054,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Distrito/Listar,primera,ok,812.324,HTTP 200; 6115 B
+2026-12-06T21:10:54.992827,20261206-211054,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Ubicacion/Listar,primera,ok,817.592,HTTP 200; 1716 B
+2026-12-06T21:10:55.010136,20261206-211054,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Multimedia/Listar,primera,ok,834.864,HTTP 200; 5952 B
+2026-12-06T21:10:55.080104,20261206-211054,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Danza/Listar,primera,ok,905.130,HTTP 200; 24786 B
+2026-12-06T21:10:55.084817,20261206-211054,release,android BP2A.250605.031.A3,catalogo_datos,remoto_segundo_plano,primera,ok,909.868,6 danzas
+2026-12-06T21:11:01.918746,20261206-211101,release,android BP2A.250605.031.A3,sesion_inicio,,,ok,,
+2026-12-06T21:11:02.054286,20261206-211101,release,android BP2A.250605.031.A3,catalogo_datos,disco,primera,ok,50.270,6 danzas
+2026-12-06T21:11:02.108044,20261206-211101,release,android BP2A.250605.031.A3,catalogo_datos,cache_memoria,primera,ok,0.000,6 danzas
+2026-12-06T21:11:02.145198,20261206-211101,release,android BP2A.250605.031.A3,catalogo_ui,primer_cuadro_con_datos,primera,ok,69.852,6 danzas
+2026-12-06T21:11:03.136899,20261206-211101,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Multimedia/Listar,primera,ok,1082.137,HTTP 200; 5952 B
+2026-12-06T21:11:03.216882,20261206-211101,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Categoria/Listar,primera,ok,1162.081,HTTP 200; 512 B
+2026-12-06T21:11:03.250403,20261206-211101,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Distrito/Listar,primera,ok,1195.478,HTTP 200; 6115 B
+2026-12-06T21:11:03.277683,20261206-211101,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Ubicacion/Listar,primera,ok,1222.945,HTTP 200; 1716 B
+2026-12-06T21:11:03.326350,20261206-211101,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Danza/Listar,primera,ok,1271.859,HTTP 200; 24786 B
+2026-12-06T21:11:03.339406,20261206-211101,release,android BP2A.250605.031.A3,catalogo_datos,remoto_segundo_plano,primera,ok,1284.968,6 danzas
+2026-12-06T21:11:09.706035,20261206-211109,release,android BP2A.250605.031.A3,sesion_inicio,,,ok,,
+2026-12-06T21:11:09.852357,20261206-211109,release,android BP2A.250605.031.A3,catalogo_datos,disco,primera,ok,52.160,6 danzas
+2026-12-06T21:11:09.872605,20261206-211109,release,android BP2A.250605.031.A3,catalogo_datos,cache_memoria,primera,ok,0.000,6 danzas
+2026-12-06T21:11:09.945750,20261206-211109,release,android BP2A.250605.031.A3,catalogo_ui,primer_cuadro_con_datos,primera,ok,88.809,6 danzas
+2026-12-06T21:11:10.626439,20261206-211109,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Multimedia/Listar,primera,ok,773.606,HTTP 200; 5952 B
+2026-12-06T21:11:10.650763,20261206-211109,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Distrito/Listar,primera,ok,797.892,HTTP 200; 6115 B
+2026-12-06T21:11:10.656654,20261206-211109,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Ubicacion/Listar,primera,ok,803.868,HTTP 200; 1716 B
+2026-12-06T21:11:10.659918,20261206-211109,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Categoria/Listar,primera,ok,807.073,HTTP 200; 512 B
+2026-12-06T21:11:10.762721,20261206-211109,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Danza/Listar,primera,ok,910.254,HTTP 200; 24786 B
+2026-12-06T21:11:10.767803,20261206-211109,release,android BP2A.250605.031.A3,catalogo_datos,remoto_segundo_plano,primera,ok,915.360,6 danzas
+2026-12-06T21:11:17.597613,20261206-211117,release,android BP2A.250605.031.A3,sesion_inicio,,,ok,,
+2026-12-06T21:11:17.736179,20261206-211117,release,android BP2A.250605.031.A3,catalogo_datos,disco,primera,ok,52.036,6 danzas
+2026-12-06T21:11:17.757433,20261206-211117,release,android BP2A.250605.031.A3,catalogo_datos,cache_memoria,primera,ok,0.000,6 danzas
+2026-12-06T21:11:17.807089,20261206-211117,release,android BP2A.250605.031.A3,catalogo_ui,primer_cuadro_con_datos,primera,ok,65.726,6 danzas
+2026-12-06T21:11:18.391359,20261206-211117,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Distrito/Listar,primera,ok,654.656,HTTP 200; 6115 B
+2026-12-06T21:11:18.418071,20261206-211117,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Categoria/Listar,primera,ok,681.381,HTTP 200; 512 B
+2026-12-06T21:11:18.542003,20261206-211117,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Ubicacion/Listar,primera,ok,805.422,HTTP 200; 1716 B
+2026-12-06T21:11:18.561225,20261206-211117,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Multimedia/Listar,primera,ok,824.592,HTTP 200; 5952 B
+2026-12-06T21:11:18.605668,20261206-211117,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Danza/Listar,primera,ok,869.374,HTTP 200; 24786 B
+2026-12-06T21:11:18.610503,20261206-211117,release,android BP2A.250605.031.A3,catalogo_datos,remoto_segundo_plano,primera,ok,874.232,6 danzas
+2026-12-06T21:11:25.501610,20261206-211125,release,android BP2A.250605.031.A3,sesion_inicio,,,ok,,
+2026-12-06T21:11:25.644154,20261206-211125,release,android BP2A.250605.031.A3,catalogo_datos,disco,primera,ok,135.440,6 danzas
+2026-12-06T21:11:25.676242,20261206-211125,release,android BP2A.250605.031.A3,catalogo_datos,cache_memoria,primera,ok,0.000,6 danzas
+2026-12-06T21:11:25.704121,20261206-211125,release,android BP2A.250605.031.A3,catalogo_ui,primer_cuadro_con_datos,primera,ok,44.065,6 danzas
+2026-12-06T21:11:26.332196,20261206-211125,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Multimedia/Listar,primera,ok,687.438,HTTP 200; 5952 B
+2026-12-06T21:11:26.352254,20261206-211125,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Categoria/Listar,primera,ok,707.681,HTTP 200; 512 B
+2026-12-06T21:11:26.367464,20261206-211125,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Distrito/Listar,primera,ok,722.859,HTTP 200; 6115 B
+2026-12-06T21:11:26.412337,20261206-211125,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Ubicacion/Listar,primera,ok,767.830,HTTP 200; 1716 B
+2026-12-06T21:11:26.503804,20261206-211125,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Danza/Listar,primera,ok,859.546,HTTP 200; 24786 B
+2026-12-06T21:11:26.511103,20261206-211125,release,android BP2A.250605.031.A3,catalogo_datos,remoto_segundo_plano,primera,ok,866.861,6 danzas
+2026-12-06T21:11:33.517419,20261206-211133,release,android BP2A.250605.031.A3,sesion_inicio,,,ok,,
+2026-12-06T21:11:33.659048,20261206-211133,release,android BP2A.250605.031.A3,catalogo_datos,disco,primera,ok,58.047,6 danzas
+2026-12-06T21:11:33.722914,20261206-211133,release,android BP2A.250605.031.A3,catalogo_datos,cache_memoria,primera,ok,0.000,6 danzas
+2026-12-06T21:11:33.750019,20261206-211133,release,android BP2A.250605.031.A3,catalogo_ui,primer_cuadro_con_datos,primera,ok,59.096,6 danzas
+2026-12-06T21:11:34.473091,20261206-211133,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Categoria/Listar,primera,ok,813.314,HTTP 200; 512 B
+2026-12-06T21:11:34.542934,20261206-211133,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Ubicacion/Listar,primera,ok,883.352,HTTP 200; 1716 B
+2026-12-06T21:11:34.665601,20261206-211133,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Multimedia/Listar,primera,ok,1005.872,HTTP 200; 5952 B
+2026-12-06T21:11:34.780864,20261206-211133,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Distrito/Listar,primera,ok,1121.095,HTTP 200; 6115 B
+2026-12-06T21:11:34.918319,20261206-211133,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Danza/Listar,primera,ok,1259.022,HTTP 200; 24786 B
+2026-12-06T21:11:34.930398,20261206-211133,release,android BP2A.250605.031.A3,catalogo_datos,remoto_segundo_plano,primera,ok,1271.164,6 danzas
+2026-12-06T21:11:41.347029,20261206-211141,release,android BP2A.250605.031.A3,sesion_inicio,,,ok,,
+2026-12-06T21:11:41.487616,20261206-211141,release,android BP2A.250605.031.A3,catalogo_datos,disco,primera,ok,132.723,6 danzas
+2026-12-06T21:11:41.507223,20261206-211141,release,android BP2A.250605.031.A3,catalogo_datos,cache_memoria,primera,ok,0.000,6 danzas
+2026-12-06T21:11:41.530993,20261206-211141,release,android BP2A.250605.031.A3,catalogo_ui,primer_cuadro_con_datos,primera,ok,39.311,6 danzas
+2026-12-06T21:11:42.174953,20261206-211141,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Ubicacion/Listar,primera,ok,686.975,HTTP 200; 1716 B
+2026-12-06T21:11:42.257256,20261206-211141,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Distrito/Listar,primera,ok,769.202,HTTP 200; 6115 B
+2026-12-06T21:11:42.269847,20261206-211141,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Multimedia/Listar,primera,ok,781.840,HTTP 200; 5952 B
+2026-12-06T21:11:42.271273,20261206-211141,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Categoria/Listar,primera,ok,783.247,HTTP 200; 512 B
+2026-12-06T21:11:42.434144,20261206-211141,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Danza/Listar,primera,ok,946.425,HTTP 200; 24786 B
+2026-12-06T21:11:42.439254,20261206-211141,release,android BP2A.250605.031.A3,catalogo_datos,remoto_segundo_plano,primera,ok,951.546,6 danzas
+2026-12-06T21:11:49.214470,20261206-211149,release,android BP2A.250605.031.A3,sesion_inicio,,,ok,,
+2026-12-06T21:11:49.342863,20261206-211149,release,android BP2A.250605.031.A3,catalogo_datos,disco,primera,ok,122.413,6 danzas
+2026-12-06T21:11:49.365121,20261206-211149,release,android BP2A.250605.031.A3,catalogo_datos,cache_memoria,primera,ok,0.000,6 danzas
+2026-12-06T21:11:49.395100,20261206-211149,release,android BP2A.250605.031.A3,catalogo_ui,primer_cuadro_con_datos,primera,ok,45.768,6 danzas
+2026-12-06T21:11:50.135323,20261206-211149,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Distrito/Listar,primera,ok,791.734,HTTP 200; 6115 B
+2026-12-06T21:11:50.138648,20261206-211149,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Categoria/Listar,primera,ok,795.118,HTTP 200; 512 B
+2026-12-06T21:11:50.203011,20261206-211149,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Multimedia/Listar,primera,ok,859.516,HTTP 200; 5952 B
+2026-12-06T21:11:50.227087,20261206-211149,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Ubicacion/Listar,primera,ok,883.672,HTTP 200; 1716 B
+2026-12-06T21:11:50.272420,20261206-211149,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Danza/Listar,primera,ok,929.422,HTTP 200; 24786 B
+2026-12-06T21:11:50.277486,20261206-211149,release,android BP2A.250605.031.A3,catalogo_datos,remoto_segundo_plano,primera,ok,934.519,6 danzas
+2026-12-06T21:11:57.088325,20261206-211157,release,android BP2A.250605.031.A3,sesion_inicio,,,ok,,
+2026-12-06T21:11:57.237686,20261206-211157,release,android BP2A.250605.031.A3,catalogo_datos,disco,primera,ok,56.737,6 danzas
+2026-12-06T21:11:57.259172,20261206-211157,release,android BP2A.250605.031.A3,catalogo_datos,cache_memoria,primera,ok,0.000,6 danzas
+2026-12-06T21:11:57.316815,20261206-211157,release,android BP2A.250605.031.A3,catalogo_ui,primer_cuadro_con_datos,primera,ok,73.700,6 danzas
+2026-12-06T21:11:57.882869,20261206-211157,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Ubicacion/Listar,primera,ok,644.664,HTTP 200; 1716 B
+2026-12-06T21:11:57.890780,20261206-211157,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Categoria/Listar,primera,ok,652.531,HTTP 200; 512 B
+2026-12-06T21:11:57.906409,20261206-211157,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Distrito/Listar,primera,ok,668.139,HTTP 200; 6115 B
+2026-12-06T21:11:57.915474,20261206-211157,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Multimedia/Listar,primera,ok,677.246,HTTP 200; 5952 B
+2026-12-06T21:11:58.020731,20261206-211157,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Danza/Listar,primera,ok,782.913,HTTP 200; 24786 B
+2026-12-06T21:11:58.025455,20261206-211157,release,android BP2A.250605.031.A3,catalogo_datos,remoto_segundo_plano,primera,ok,787.673,6 danzas
+2026-12-06T21:12:04.992990,20261206-211204,release,android BP2A.250605.031.A3,sesion_inicio,,,ok,,
+2026-12-06T21:12:05.054122,20261206-211204,release,android BP2A.250605.031.A3,catalogo_datos,disco,primera,ok,55.400,6 danzas
+2026-12-06T21:12:05.153371,20261206-211204,release,android BP2A.250605.031.A3,catalogo_datos,cache_memoria,primera,ok,0.000,6 danzas
+2026-12-06T21:12:05.188191,20261206-211204,release,android BP2A.250605.031.A3,catalogo_ui,primer_cuadro_con_datos,primera,ok,51.148,6 danzas
+2026-12-06T21:12:05.769478,20261206-211204,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Ubicacion/Listar,primera,ok,714.989,HTTP 200; 1716 B
+2026-12-06T21:12:05.854123,20261206-211204,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Categoria/Listar,primera,ok,799.589,HTTP 200; 512 B
+2026-12-06T21:12:05.870912,20261206-211204,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Multimedia/Listar,primera,ok,816.389,HTTP 200; 5952 B
+2026-12-06T21:12:05.876998,20261206-211204,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Distrito/Listar,primera,ok,822.389,HTTP 200; 6115 B
+2026-12-06T21:12:05.972954,20261206-211204,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Danza/Listar,primera,ok,918.721,HTTP 200; 24786 B
+2026-12-06T21:12:05.977695,20261206-211204,release,android BP2A.250605.031.A3,catalogo_datos,remoto_segundo_plano,primera,ok,923.499,6 danzas
+2026-12-06T21:12:12.855984,20261206-211212,release,android BP2A.250605.031.A3,sesion_inicio,,,ok,,
+2026-12-06T21:12:12.997418,20261206-211212,release,android BP2A.250605.031.A3,catalogo_datos,disco,primera,ok,58.299,6 danzas
+2026-12-06T21:12:13.023167,20261206-211212,release,android BP2A.250605.031.A3,catalogo_datos,cache_memoria,primera,ok,0.000,6 danzas
+2026-12-06T21:12:13.067904,20261206-211212,release,android BP2A.250605.031.A3,catalogo_ui,primer_cuadro_con_datos,primera,ok,60.292,6 danzas
+2026-12-06T21:12:13.729054,20261206-211212,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Multimedia/Listar,primera,ok,731.143,HTTP 200; 5952 B
+2026-12-06T21:12:13.755226,20261206-211212,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Ubicacion/Listar,primera,ok,757.365,HTTP 200; 1716 B
+2026-12-06T21:12:13.765543,20261206-211212,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Distrito/Listar,primera,ok,767.582,HTTP 200; 6115 B
+2026-12-06T21:12:13.803690,20261206-211212,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Categoria/Listar,primera,ok,805.764,HTTP 200; 512 B
+2026-12-06T21:12:13.887234,20261206-211212,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Danza/Listar,primera,ok,889.708,HTTP 200; 24786 B
+2026-12-06T21:12:13.892032,20261206-211212,release,android BP2A.250605.031.A3,catalogo_datos,remoto_segundo_plano,primera,ok,894.523,6 danzas
+2026-12-06T21:12:20.663966,20261206-211220,release,android BP2A.250605.031.A3,sesion_inicio,,,ok,,
+2026-12-06T21:12:20.798401,20261206-211220,release,android BP2A.250605.031.A3,catalogo_datos,disco,primera,ok,56.707,6 danzas
+2026-12-06T21:12:20.854118,20261206-211220,release,android BP2A.250605.031.A3,catalogo_datos,cache_memoria,primera,ok,0.000,6 danzas
+2026-12-06T21:12:20.936152,20261206-211220,release,android BP2A.250605.031.A3,catalogo_ui,primer_cuadro_con_datos,primera,ok,105.583,6 danzas
+2026-12-06T21:12:21.998762,20261206-211220,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Categoria/Listar,primera,ok,1199.849,HTTP 200; 512 B
+2026-12-06T21:12:21.999626,20261206-211220,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Ubicacion/Listar,primera,ok,1200.778,HTTP 200; 1716 B
+2026-12-06T21:12:22.000834,20261206-211220,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Multimedia/Listar,primera,ok,1202.011,HTTP 200; 5952 B
+2026-12-06T21:12:22.002439,20261206-211220,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Distrito/Listar,primera,ok,1203.566,HTTP 200; 6115 B
+2026-12-06T21:12:22.156400,20261206-211220,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Danza/Listar,primera,ok,1357.821,HTTP 200; 24786 B
+2026-12-06T21:12:22.168756,20261206-211220,release,android BP2A.250605.031.A3,catalogo_datos,remoto_segundo_plano,primera,ok,1370.092,6 danzas
+2026-12-06T21:12:28.473886,20261206-211228,release,android BP2A.250605.031.A3,sesion_inicio,,,ok,,
+2026-12-06T21:12:28.612744,20261206-211228,release,android BP2A.250605.031.A3,catalogo_datos,disco,primera,ok,51.256,6 danzas
+2026-12-06T21:12:28.633562,20261206-211228,release,android BP2A.250605.031.A3,catalogo_datos,cache_memoria,primera,ok,0.000,6 danzas
+2026-12-06T21:12:28.694014,20261206-211228,release,android BP2A.250605.031.A3,catalogo_ui,primer_cuadro_con_datos,primera,ok,75.092,6 danzas
+2026-12-06T21:12:29.264269,20261206-211228,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Ubicacion/Listar,primera,ok,651.100,HTTP 200; 1716 B
+2026-12-06T21:12:29.334376,20261206-211228,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Categoria/Listar,primera,ok,721.196,HTTP 200; 512 B
+2026-12-06T21:12:29.343970,20261206-211228,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Distrito/Listar,primera,ok,730.731,HTTP 200; 6115 B
+2026-12-06T21:12:29.348086,20261206-211228,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Multimedia/Listar,primera,ok,734.921,HTTP 200; 5952 B
+2026-12-06T21:12:29.400709,20261206-211228,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Danza/Listar,primera,ok,787.858,HTTP 200; 24786 B
+2026-12-06T21:12:29.405393,20261206-211228,release,android BP2A.250605.031.A3,catalogo_datos,remoto_segundo_plano,primera,ok,792.561,6 danzas
+2026-12-06T21:12:36.306763,20261206-211236,release,android BP2A.250605.031.A3,sesion_inicio,,,ok,,
+2026-12-06T21:12:36.437234,20261206-211236,release,android BP2A.250605.031.A3,catalogo_datos,disco,primera,ok,124.373,6 danzas
+2026-12-06T21:12:36.455023,20261206-211236,release,android BP2A.250605.031.A3,catalogo_datos,cache_memoria,primera,ok,0.000,6 danzas
+2026-12-06T21:12:36.487910,20261206-211236,release,android BP2A.250605.031.A3,catalogo_ui,primer_cuadro_con_datos,primera,ok,48.279,6 danzas
+2026-12-06T21:12:37.030838,20261206-211236,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Multimedia/Listar,primera,ok,593.099,HTTP 200; 5952 B
+2026-12-06T21:12:37.102080,20261206-211236,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Ubicacion/Listar,primera,ok,664.410,HTTP 200; 1716 B
+2026-12-06T21:12:37.121116,20261206-211236,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Distrito/Listar,primera,ok,683.343,HTTP 200; 6115 B
+2026-12-06T21:12:37.121736,20261206-211236,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Categoria/Listar,primera,ok,684.007,HTTP 200; 512 B
+2026-12-06T21:12:37.220870,20261206-211236,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Danza/Listar,primera,ok,783.520,HTTP 200; 24786 B
+2026-12-06T21:12:37.225894,20261206-211236,release,android BP2A.250605.031.A3,catalogo_datos,remoto_segundo_plano,primera,ok,788.571,6 danzas
+2026-12-06T21:12:44.134831,20261206-211244,release,android BP2A.250605.031.A3,sesion_inicio,,,ok,,
+2026-12-06T21:12:44.260374,20261206-211244,release,android BP2A.250605.031.A3,catalogo_datos,disco,primera,ok,119.367,6 danzas
+2026-12-06T21:12:44.280958,20261206-211244,release,android BP2A.250605.031.A3,catalogo_datos,cache_memoria,primera,ok,0.000,6 danzas
+2026-12-06T21:12:44.311715,20261206-211244,release,android BP2A.250605.031.A3,catalogo_ui,primer_cuadro_con_datos,primera,ok,46.518,6 danzas
+2026-12-06T21:12:45.008745,20261206-211244,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Categoria/Listar,primera,ok,747.761,HTTP 200; 512 B
+2026-12-06T21:12:45.018531,20261206-211244,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Multimedia/Listar,primera,ok,757.596,HTTP 200; 5952 B
+2026-12-06T21:12:45.031254,20261206-211244,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Distrito/Listar,primera,ok,770.261,HTTP 200; 6115 B
+2026-12-06T21:12:45.033798,20261206-211244,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Ubicacion/Listar,primera,ok,772.904,HTTP 200; 1716 B
+2026-12-06T21:12:45.132409,20261206-211244,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Danza/Listar,primera,ok,871.929,HTTP 200; 24786 B
+2026-12-06T21:12:45.137518,20261206-211244,release,android BP2A.250605.031.A3,catalogo_datos,remoto_segundo_plano,primera,ok,877.040,6 danzas
+2026-12-06T21:12:52.023664,20261206-211252,release,android BP2A.250605.031.A3,sesion_inicio,,,ok,,
+2026-12-06T21:12:52.161667,20261206-211252,release,android BP2A.250605.031.A3,catalogo_datos,disco,primera,ok,51.515,6 danzas
+2026-12-06T21:12:52.211814,20261206-211252,release,android BP2A.250605.031.A3,catalogo_datos,cache_memoria,primera,ok,0.000,6 danzas
+2026-12-06T21:12:52.247152,20261206-211252,release,android BP2A.250605.031.A3,catalogo_ui,primer_cuadro_con_datos,primera,ok,61.101,6 danzas
+2026-12-06T21:12:54.976200,20261206-211252,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Categoria/Listar,primera,ok,2813.917,HTTP 200; 512 B
+2026-12-06T21:12:55.091355,20261206-211252,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Ubicacion/Listar,primera,ok,2929.140,HTTP 200; 1716 B
+2026-12-06T21:12:55.420553,20261206-211252,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Distrito/Listar,primera,ok,3258.262,HTTP 200; 6115 B
+2026-12-06T21:12:55.421509,20261206-211252,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Multimedia/Listar,primera,ok,3259.268,HTTP 200; 5952 B
+2026-12-06T21:12:55.441660,20261206-211252,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Danza/Listar,primera,ok,3279.805,HTTP 200; 24786 B
+2026-12-06T21:12:55.450938,20261206-211252,release,android BP2A.250605.031.A3,catalogo_datos,remoto_segundo_plano,primera,ok,3289.103,6 danzas
+2026-12-06T21:12:59.908447,20261206-211259,release,android BP2A.250605.031.A3,sesion_inicio,,,ok,,
+2026-12-06T21:13:00.056309,20261206-211259,release,android BP2A.250605.031.A3,catalogo_datos,disco,primera,ok,59.324,6 danzas
+2026-12-06T21:13:00.111551,20261206-211259,release,android BP2A.250605.031.A3,catalogo_datos,cache_memoria,primera,ok,0.000,6 danzas
+2026-12-06T21:13:00.155868,20261206-211259,release,android BP2A.250605.031.A3,catalogo_ui,primer_cuadro_con_datos,primera,ok,70.197,6 danzas
+2026-12-06T21:13:00.900100,20261206-211259,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Multimedia/Listar,primera,ok,843.240,HTTP 200; 5952 B
+2026-12-06T21:13:00.927889,20261206-211259,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Distrito/Listar,primera,ok,871.021,HTTP 200; 6115 B
+2026-12-06T21:13:00.942556,20261206-211259,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Categoria/Listar,primera,ok,885.712,HTTP 200; 512 B
+2026-12-06T21:13:00.942852,20261206-211259,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Ubicacion/Listar,primera,ok,886.104,HTTP 200; 1716 B
+2026-12-06T21:13:01.081270,20261206-211259,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Danza/Listar,primera,ok,1024.847,HTTP 200; 24786 B
+2026-12-06T21:13:01.087362,20261206-211259,release,android BP2A.250605.031.A3,catalogo_datos,remoto_segundo_plano,primera,ok,1030.976,6 danzas
+2026-12-06T21:13:07.754433,20261206-211307,release,android BP2A.250605.031.A3,sesion_inicio,,,ok,,
+2026-12-06T21:13:07.890323,20261206-211307,release,android BP2A.250605.031.A3,catalogo_datos,disco,primera,ok,53.383,6 danzas
+2026-12-06T21:13:07.947466,20261206-211307,release,android BP2A.250605.031.A3,catalogo_datos,cache_memoria,primera,ok,0.000,6 danzas
+2026-12-06T21:13:07.990463,20261206-211307,release,android BP2A.250605.031.A3,catalogo_ui,primer_cuadro_con_datos,primera,ok,74.275,6 danzas
+2026-12-06T21:13:08.589533,20261206-211307,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Distrito/Listar,primera,ok,698.699,HTTP 200; 6115 B
+2026-12-06T21:13:08.743643,20261206-211307,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Multimedia/Listar,primera,ok,852.886,HTTP 200; 5952 B
+2026-12-06T21:13:08.752558,20261206-211307,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Ubicacion/Listar,primera,ok,861.846,HTTP 200; 1716 B
+2026-12-06T21:13:08.752975,20261206-211307,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Categoria/Listar,primera,ok,862.203,HTTP 200; 512 B
+2026-12-06T21:13:08.893856,20261206-211307,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Danza/Listar,primera,ok,1003.408,HTTP 200; 24786 B
+2026-12-06T21:13:08.898592,20261206-211307,release,android BP2A.250605.031.A3,catalogo_datos,remoto_segundo_plano,primera,ok,1008.178,6 danzas
+2026-12-06T21:13:15.619221,20261206-211315,release,android BP2A.250605.031.A3,sesion_inicio,,,ok,,
+2026-12-06T21:13:15.680386,20261206-211315,release,android BP2A.250605.031.A3,catalogo_datos,disco,primera,ok,55.389,6 danzas
+2026-12-06T21:13:15.781829,20261206-211315,release,android BP2A.250605.031.A3,catalogo_datos,cache_memoria,primera,ok,0.000,6 danzas
+2026-12-06T21:13:15.817379,20261206-211315,release,android BP2A.250605.031.A3,catalogo_ui,primer_cuadro_con_datos,primera,ok,52.620,6 danzas
+2026-12-06T21:13:16.393017,20261206-211315,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Ubicacion/Listar,primera,ok,712.203,HTTP 200; 1716 B
+2026-12-06T21:13:16.400435,20261206-211315,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Distrito/Listar,primera,ok,719.519,HTTP 200; 6115 B
+2026-12-06T21:13:16.402187,20261206-211315,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Categoria/Listar,primera,ok,721.316,HTTP 200; 512 B
+2026-12-06T21:13:16.402720,20261206-211315,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Multimedia/Listar,primera,ok,721.888,HTTP 200; 5952 B
+2026-12-06T21:13:16.560263,20261206-211315,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Danza/Listar,primera,ok,879.769,HTTP 200; 24786 B
+2026-12-06T21:13:16.567456,20261206-211315,release,android BP2A.250605.031.A3,catalogo_datos,remoto_segundo_plano,primera,ok,886.980,6 danzas
+2026-12-06T21:13:23.506446,20261206-211323,release,android BP2A.250605.031.A3,sesion_inicio,,,ok,,
+2026-12-06T21:13:23.566410,20261206-211323,release,android BP2A.250605.031.A3,catalogo_datos,disco,primera,ok,53.453,6 danzas
+2026-12-06T21:13:23.666903,20261206-211323,release,android BP2A.250605.031.A3,catalogo_datos,cache_memoria,primera,ok,0.000,6 danzas
+2026-12-06T21:13:23.700628,20261206-211323,release,android BP2A.250605.031.A3,catalogo_ui,primer_cuadro_con_datos,primera,ok,50.901,6 danzas
+2026-12-06T21:13:24.239362,20261206-211323,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Ubicacion/Listar,primera,ok,672.585,HTTP 200; 1716 B
+2026-12-06T21:13:24.246582,20261206-211323,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Distrito/Listar,primera,ok,679.730,HTTP 200; 6115 B
+2026-12-06T21:13:24.261185,20261206-211323,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Multimedia/Listar,primera,ok,694.366,HTTP 200; 5952 B
+2026-12-06T21:13:24.264517,20261206-211323,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Categoria/Listar,primera,ok,697.683,HTTP 200; 512 B
+2026-12-06T21:13:24.396277,20261206-211323,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Danza/Listar,primera,ok,829.763,HTTP 200; 24786 B
+2026-12-06T21:13:24.402846,20261206-211323,release,android BP2A.250605.031.A3,catalogo_datos,remoto_segundo_plano,primera,ok,836.312,6 danzas

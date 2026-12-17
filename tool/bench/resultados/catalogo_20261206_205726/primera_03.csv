@@ -1,0 +1,11 @@
+fecha_hora,sesion,modo,so,escenario,objeto,condicion,resultado,valor_ms,extra
+2026-12-06T20:57:58.071266,20261206-205758,release,android BP2A.250605.031.A3,sesion_inicio,,,ok,,
+2026-12-06T20:58:03.953803,20261206-205758,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Categoria/Listar,primera,ok,5866.714,HTTP 200; 512 B
+2026-12-06T20:58:10.994208,20261206-205758,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Multimedia/Listar,primera,ok,12907.172,HTTP 200; 5952 B
+2026-12-06T20:58:10.995043,20261206-205758,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Ubicacion/Listar,primera,ok,12908.128,HTTP 200; 1716 B
+2026-12-06T20:58:10.998666,20261206-205758,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Distrito/Listar,primera,ok,12911.614,HTTP 200; 6115 B
+2026-12-06T20:58:13.624568,20261206-205758,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Danza/Listar,primera,ok,15537.698,HTTP 200; 24786 B
+2026-12-06T20:58:13.631893,20261206-205758,release,android BP2A.250605.031.A3,catalogo_datos,remoto,primera,ok,15545.160,6 danzas
+2026-12-06T20:58:19.626733,20261206-205758,release,android BP2A.250605.031.A3,catalogo_datos,precarga_bloqueante,primera,ok,21547.717,6 archivos
+2026-12-06T20:58:19.654054,20261206-205758,release,android BP2A.250605.031.A3,catalogo_datos,cache_memoria,primera,ok,0.000,6 danzas
+2026-12-06T20:58:19.672340,20261206-205758,release,android BP2A.250605.031.A3,catalogo_ui,primer_cuadro_con_datos,primera,ok,38.664,6 danzas

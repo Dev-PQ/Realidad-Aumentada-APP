@@ -1,0 +1,8 @@
+﻿Prueba de estabilidad con Monkey - 2026-12-06 22:10
+Dispositivo: Xiaomi 25080RABDG, Android 16 (API 36)
+Corridas: 10  |  Eventos por corrida: 2000  |  Pausa: 250 ms  |  Semilla base: 2026
+Eventos totales: 20000
+Corridas sin fallos: 10 de 10 (100 %)
+Cierres inesperados (CRASH): 0
+Aplicación sin respuesta (ANR): 0
+Fallos nativos (Fatal signal): 0

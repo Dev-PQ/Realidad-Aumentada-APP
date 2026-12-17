@@ -1,0 +1,4 @@
+{
+  "_comment": "URL base del servicio Danzas_RA_GE.WebApi que consume la app. Edita 'api_base_url' para apuntar a otro servidor (sin barra final). Precedencia: --dart-define=API_BASE_URL  >  este archivo  >  valor por defecto (10.0.2.2 emulador / localhost escritorio). Tras cambiarlo: hot restart en debug, o reconstruir el APK en release.",
+  "api_base_url": "https://app-danzas-ctc0hpdwavb3hrau.brazilsouth-01.azurewebsites.net"
+}

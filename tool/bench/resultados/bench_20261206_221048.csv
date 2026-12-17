@@ -1,0 +1,411 @@
+fecha_hora,sesion,modo,so,escenario,objeto,condicion,resultado,valor_ms,extra
+2026-12-06T21:36:04.137531,20261206-213604,release,android BP2A.250605.031.A3,sesion_inicio,,,ok,,
+2026-12-06T21:36:04.290700,20261206-213604,release,android BP2A.250605.031.A3,catalogo_datos,disco,primera,ok,144.544,6 danzas
+2026-12-06T21:36:04.374174,20261206-213604,release,android BP2A.250605.031.A3,catalogo_datos,cache_memoria,primera,ok,0.001,6 danzas
+2026-12-06T21:36:04.581012,20261206-213604,release,android BP2A.250605.031.A3,catalogo_ui,primer_cuadro_con_datos,primera,ok,276.446,6 danzas
+2026-12-06T21:36:05.329622,20261206-213604,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Danza/Listar,primera,ok,1038.610,HTTP 200; 24786 B
+2026-12-06T21:36:05.362977,20261206-213604,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Distrito/Listar,primera,ok,1070.445,HTTP 200; 6115 B
+2026-12-06T21:36:05.368873,20261206-213604,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Categoria/Listar,primera,ok,1076.269,HTTP 200; 512 B
+2026-12-06T21:36:05.370460,20261206-213604,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Multimedia/Listar,primera,ok,1078.253,HTTP 200; 5952 B
+2026-12-06T21:36:05.381811,20261206-213604,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Ubicacion/Listar,primera,ok,1089.849,HTTP 200; 1716 B
+2026-12-06T21:36:05.388966,20261206-213604,release,android BP2A.250605.031.A3,catalogo_datos,remoto_segundo_plano,primera,ok,1098.087,6 danzas
+2026-12-06T21:36:25.261755,20261206-213604,release,android BP2A.250605.031.A3,descarga_multimedia,qhashwa_checca_17.mp3,primera,ok,17715.339,HTTP 200; 9791247 B
+2026-12-06T21:36:40.606121,20261206-213604,release,android BP2A.250605.031.A3,catalogo_datos,cache_memoria,repetida,ok,0.000,6 danzas
+2026-12-06T21:37:56.681711,20261206-213756,release,android BP2A.250605.031.A3,sesion_inicio,,,ok,,
+2026-12-06T21:37:56.927323,20261206-213756,release,android BP2A.250605.031.A3,catalogo_datos,disco,primera,ok,238.372,6 danzas
+2026-12-06T21:37:56.955199,20261206-213756,release,android BP2A.250605.031.A3,catalogo_datos,cache_memoria,primera,ok,0.000,6 danzas
+2026-12-06T21:37:57.015518,20261206-213756,release,android BP2A.250605.031.A3,catalogo_ui,primer_cuadro_con_datos,primera,ok,80.933,6 danzas
+2026-12-06T21:37:57.615501,20261206-213756,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Categoria/Listar,primera,ok,687.323,HTTP 200; 512 B
+2026-12-06T21:37:57.684031,20261206-213756,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Ubicacion/Listar,primera,ok,756.009,HTTP 200; 1716 B
+2026-12-06T21:37:57.688194,20261206-213756,release,android BP2A.250605.031.A3,error_flutter,services library,,error,,Bad state: Too many elements
+2026-12-06T21:37:57.707880,20261206-213756,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Multimedia/Listar,primera,ok,779.741,HTTP 200; 5952 B
+2026-12-06T21:37:57.717119,20261206-213756,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Distrito/Listar,primera,ok,788.944,HTTP 200; 6115 B
+2026-12-06T21:37:57.816142,20261206-213756,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Danza/Listar,primera,ok,888.651,HTTP 200; 24786 B
+2026-12-06T21:37:57.820454,20261206-213756,release,android BP2A.250605.031.A3,catalogo_datos,remoto_segundo_plano,primera,ok,893.025,6 danzas
+2026-12-06T21:38:01.976817,20261206-213756,release,android BP2A.250605.031.A3,descarga_multimedia,alzados_4.mp3,primera,ok,2534.558,HTTP 200; 4326597 B
+2026-12-06T21:38:02.303292,20261206-213756,release,android BP2A.250605.031.A3,catalogo_datos,cache_memoria,repetida,ok,0.000,6 danzas
+2026-12-06T21:38:14.490996,20261206-213814,release,android BP2A.250605.031.A3,sesion_inicio,,,ok,,
+2026-12-06T21:38:14.751402,20261206-213814,release,android BP2A.250605.031.A3,catalogo_datos,disco,primera,ok,60.111,6 danzas
+2026-12-06T21:38:14.845223,20261206-213814,release,android BP2A.250605.031.A3,catalogo_datos,cache_memoria,primera,ok,0.000,6 danzas
+2026-12-06T21:38:14.912190,20261206-213814,release,android BP2A.250605.031.A3,catalogo_ui,primer_cuadro_con_datos,primera,ok,92.333,6 danzas
+2026-12-06T21:38:15.614229,20261206-213814,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Distrito/Listar,primera,ok,861.972,HTTP 200; 6115 B
+2026-12-06T21:38:15.621748,20261206-213814,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Multimedia/Listar,primera,ok,869.565,HTTP 200; 5952 B
+2026-12-06T21:38:15.622942,20261206-213814,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Categoria/Listar,primera,ok,870.742,HTTP 200; 512 B
+2026-12-06T21:38:15.685330,20261206-213814,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Ubicacion/Listar,primera,ok,933.227,HTTP 200; 1716 B
+2026-12-06T21:38:15.814755,20261206-213814,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Danza/Listar,primera,ok,1063.172,HTTP 200; 24786 B
+2026-12-06T21:38:15.819440,20261206-213814,release,android BP2A.250605.031.A3,catalogo_datos,remoto_segundo_plano,primera,ok,1067.864,6 danzas
+2026-12-06T21:38:26.120131,20261206-213814,release,android BP2A.250605.031.A3,descarga_multimedia,qanchi_mamuera_6.glb,primera,ok,8614.087,HTTP 200; 9010740 B
+2026-12-06T21:38:28.296522,20261206-213814,release,android BP2A.250605.031.A3,descarga_multimedia,quellocanchi_11.glb,primera,ok,10757.085,HTTP 200; 9984012 B
+2026-12-06T21:38:30.188221,20261206-213814,release,android BP2A.250605.031.A3,descarga_multimedia,wallatas_patacancha_27.mp3,primera,ok,12523.753,HTTP 200; 4843249 B
+2026-12-06T21:38:30.556787,20261206-213814,release,android BP2A.250605.031.A3,descarga_multimedia,qhashwa_checca_16.glb,primera,ok,12935.899,HTTP 200; 8229240 B
+2026-12-06T21:38:33.377003,20261206-213814,release,android BP2A.250605.031.A3,ra_ruta_modelo,qanchi_mamuera,primera,ok,10.268,archivo_descargado
+2026-12-06T21:38:33.411389,20261206-213814,release,android BP2A.250605.031.A3,ra_visor_montado,qanchi_mamuera,primera,ok,44.733,archivo_descargado
+2026-12-06T21:38:34.773899,20261206-213814,release,android BP2A.250605.031.A3,descarga_multimedia,tupay_21.glb,primera,ok,17140.168,HTTP 200; 9908340 B
+2026-12-06T21:38:35.988491,20261206-213814,release,android BP2A.250605.031.A3,ra_modelo_cargado,qanchi_mamuera,primera,ok,2621.830,archivo_descargado
+2026-12-06T21:38:55.942540,20261206-213814,release,android BP2A.250605.031.A3,ra_ruta_modelo,qanchi_mamuera,repetida,ok,4.060,archivo_descargado
+2026-12-06T21:38:55.977590,20261206-213814,release,android BP2A.250605.031.A3,ra_visor_montado,qanchi_mamuera,repetida,ok,39.121,archivo_descargado
+2026-12-06T21:38:57.156787,20261206-213814,release,android BP2A.250605.031.A3,ra_modelo_cargado,qanchi_mamuera,repetida,ok,1217.977,archivo_descargado
+2026-12-06T21:39:09.255545,20261206-213814,release,android BP2A.250605.031.A3,ra_ruta_modelo,qanchi_mamuera,repetida,ok,8.215,archivo_descargado
+2026-12-06T21:39:09.269545,20261206-213814,release,android BP2A.250605.031.A3,ra_visor_montado,qanchi_mamuera,repetida,ok,22.156,archivo_descargado
+2026-12-06T21:39:10.808898,20261206-213814,release,android BP2A.250605.031.A3,ra_modelo_cargado,qanchi_mamuera,repetida,ok,1561.534,archivo_descargado
+2026-12-06T21:39:15.731256,20261206-213814,release,android BP2A.250605.031.A3,ra_ruta_modelo,qanchi_mamuera,repetida,ok,6.192,archivo_descargado
+2026-12-06T21:39:15.756229,20261206-213814,release,android BP2A.250605.031.A3,ra_visor_montado,qanchi_mamuera,repetida,ok,31.183,archivo_descargado
+2026-12-06T21:39:17.296610,20261206-213814,release,android BP2A.250605.031.A3,ra_modelo_cargado,qanchi_mamuera,repetida,ok,1571.538,archivo_descargado
+2026-12-06T21:39:21.041189,20261206-213814,release,android BP2A.250605.031.A3,ra_ruta_modelo,qanchi_mamuera,repetida,ok,11.503,archivo_descargado
+2026-12-06T21:39:21.083724,20261206-213814,release,android BP2A.250605.031.A3,ra_visor_montado,qanchi_mamuera,repetida,ok,53.925,archivo_descargado
+2026-12-06T21:39:23.336102,20261206-213814,release,android BP2A.250605.031.A3,ra_modelo_cargado,qanchi_mamuera,repetida,ok,2306.432,archivo_descargado
+2026-12-06T21:39:31.651692,20261206-213814,release,android BP2A.250605.031.A3,ra_ruta_modelo,qanchi_mamuera,repetida,ok,4.536,archivo_descargado
+2026-12-06T21:39:31.675702,20261206-213814,release,android BP2A.250605.031.A3,ra_visor_montado,qanchi_mamuera,repetida,ok,28.531,archivo_descargado
+2026-12-06T21:39:34.021045,20261206-213814,release,android BP2A.250605.031.A3,ra_modelo_cargado,qanchi_mamuera,repetida,ok,2373.783,archivo_descargado
+2026-12-06T21:39:34.619500,20261206-213814,release,android BP2A.250605.031.A3,ra_ruta_modelo,qanchi_mamuera,repetida,ok,12.932,archivo_descargado
+2026-12-06T21:39:34.635515,20261206-213814,release,android BP2A.250605.031.A3,ra_visor_montado,qanchi_mamuera,repetida,ok,28.942,archivo_descargado
+2026-12-06T21:39:37.717813,20261206-213814,release,android BP2A.250605.031.A3,ra_modelo_cargado,qanchi_mamuera,repetida,ok,3111.318,archivo_descargado
+2026-12-06T21:39:41.204974,20261206-213814,release,android BP2A.250605.031.A3,ra_ruta_modelo,qanchi_mamuera,repetida,ok,7.186,archivo_descargado
+2026-12-06T21:39:41.224532,20261206-213814,release,android BP2A.250605.031.A3,ra_visor_montado,qanchi_mamuera,repetida,ok,26.653,archivo_descargado
+2026-12-06T21:39:44.836543,20261206-213814,release,android BP2A.250605.031.A3,ra_modelo_cargado,qanchi_mamuera,repetida,ok,3638.767,archivo_descargado
+2026-12-06T21:39:44.967140,20261206-213814,release,android BP2A.250605.031.A3,ra_ruta_modelo,qanchi_mamuera,repetida,ok,4.184,archivo_descargado
+2026-12-06T21:39:44.976444,20261206-213814,release,android BP2A.250605.031.A3,ra_visor_montado,qanchi_mamuera,repetida,ok,13.489,archivo_descargado
+2026-12-06T21:39:49.871191,20261206-213814,release,android BP2A.250605.031.A3,ra_modelo_cargado,qanchi_mamuera,repetida,ok,4908.217,archivo_descargado
+2026-12-06T21:39:52.762719,20261206-213814,release,android BP2A.250605.031.A3,ra_ruta_modelo,qanchi_mamuera,repetida,ok,4.771,archivo_descargado
+2026-12-06T21:39:52.768496,20261206-213814,release,android BP2A.250605.031.A3,ra_visor_montado,qanchi_mamuera,repetida,ok,10.504,archivo_descargado
+2026-12-06T21:39:56.647159,20261206-213814,release,android BP2A.250605.031.A3,ra_modelo_cargado,qanchi_mamuera,repetida,ok,3889.219,archivo_descargado
+2026-12-06T21:40:08.288068,20261206-213814,release,android BP2A.250605.031.A3,ra_ruta_modelo,qanchi_mamuera,repetida,ok,14.553,archivo_descargado
+2026-12-06T21:40:08.312928,20261206-213814,release,android BP2A.250605.031.A3,ra_visor_montado,qanchi_mamuera,repetida,ok,39.456,archivo_descargado
+2026-12-06T21:41:26.298828,20261206-214126,release,android BP2A.250605.031.A3,sesion_inicio,,,ok,,
+2026-12-06T21:41:26.670814,20261206-214126,release,android BP2A.250605.031.A3,catalogo_datos,disco,primera,ok,359.312,6 danzas
+2026-12-06T21:41:26.778665,20261206-214126,release,android BP2A.250605.031.A3,catalogo_datos,cache_memoria,primera,ok,0.000,6 danzas
+2026-12-06T21:41:26.844268,20261206-214126,release,android BP2A.250605.031.A3,catalogo_ui,primer_cuadro_con_datos,primera,ok,93.309,6 danzas
+2026-12-06T21:41:27.836784,20261206-214126,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Ubicacion/Listar,primera,ok,1165.498,HTTP 200; 1716 B
+2026-12-06T21:41:27.847113,20261206-214126,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Multimedia/Listar,primera,ok,1175.776,HTTP 200; 5952 B
+2026-12-06T21:41:27.847719,20261206-214126,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Categoria/Listar,primera,ok,1176.375,HTTP 200; 512 B
+2026-12-06T21:41:27.979,20261206-214126,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Distrito/Listar,primera,ok,1307.619,HTTP 200; 6115 B
+2026-12-06T21:41:28.140982,20261206-214126,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Danza/Listar,primera,ok,1470.035,HTTP 200; 24786 B
+2026-12-06T21:41:28.145691,20261206-214126,release,android BP2A.250605.031.A3,catalogo_datos,remoto_segundo_plano,primera,ok,1474.779,6 danzas
+2026-12-06T21:41:28.422814,20261206-214126,release,android BP2A.250605.031.A3,catalogo_datos,cache_memoria,repetida,ok,0.000,6 danzas
+2026-12-06T21:41:52.473369,20261206-214126,release,android BP2A.250605.031.A3,catalogo_datos,cache_memoria,repetida,ok,0.000,6 danzas
+2026-12-06T21:42:10.625082,20261206-214126,release,android BP2A.250605.031.A3,ra_ruta_modelo,qhashwa_checca,primera,ok,11.068,archivo_descargado
+2026-12-06T21:42:10.669965,20261206-214126,release,android BP2A.250605.031.A3,ra_visor_montado,qhashwa_checca,primera,ok,55.941,archivo_descargado
+2026-12-06T21:42:12.081320,20261206-214126,release,android BP2A.250605.031.A3,ra_modelo_cargado,qhashwa_checca,primera,ok,1467.303,archivo_descargado
+2026-12-06T21:42:25.170365,20261206-214126,release,android BP2A.250605.031.A3,ra_ruta_modelo,qhashwa_checca,repetida,ok,5.354,archivo_descargado
+2026-12-06T21:42:25.185541,20261206-214126,release,android BP2A.250605.031.A3,ra_visor_montado,qhashwa_checca,repetida,ok,20.465,archivo_descargado
+2026-12-06T21:42:26.316657,20261206-214126,release,android BP2A.250605.031.A3,ra_modelo_cargado,qhashwa_checca,repetida,ok,1151.647,archivo_descargado
+2026-12-06T21:42:44.980837,20261206-214126,release,android BP2A.250605.031.A3,ra_ruta_modelo,qhashwa_checca,repetida,ok,14.122,archivo_descargado
+2026-12-06T21:42:44.987511,20261206-214126,release,android BP2A.250605.031.A3,ra_visor_montado,qhashwa_checca,repetida,ok,20.961,archivo_descargado
+2026-12-06T21:42:46.536905,20261206-214126,release,android BP2A.250605.031.A3,ra_modelo_cargado,qhashwa_checca,repetida,ok,1570.320,archivo_descargado
+2026-12-06T21:42:51.804957,20261206-214126,release,android BP2A.250605.031.A3,ra_ruta_modelo,qhashwa_checca,repetida,ok,5.504,archivo_descargado
+2026-12-06T21:42:51.812982,20261206-214126,release,android BP2A.250605.031.A3,ra_visor_montado,qhashwa_checca,repetida,ok,13.597,archivo_descargado
+2026-12-06T21:42:53.396471,20261206-214126,release,android BP2A.250605.031.A3,ra_modelo_cargado,qhashwa_checca,repetida,ok,1597.040,archivo_descargado
+2026-12-06T21:43:07.194025,20261206-214126,release,android BP2A.250605.031.A3,ra_ruta_modelo,qhashwa_checca,repetida,ok,12.810,archivo_descargado
+2026-12-06T21:43:07.205150,20261206-214126,release,android BP2A.250605.031.A3,ra_visor_montado,qhashwa_checca,repetida,ok,24.010,archivo_descargado
+2026-12-06T21:43:09.128429,20261206-214126,release,android BP2A.250605.031.A3,ra_modelo_cargado,qhashwa_checca,repetida,ok,1947.279,archivo_descargado
+2026-12-06T21:43:10.357907,20261206-214126,release,android BP2A.250605.031.A3,ra_ruta_modelo,qhashwa_checca,repetida,ok,4.773,archivo_descargado
+2026-12-06T21:43:10.371440,20261206-214126,release,android BP2A.250605.031.A3,ra_visor_montado,qhashwa_checca,repetida,ok,18.281,archivo_descargado
+2026-12-06T21:43:12.835573,20261206-214126,release,android BP2A.250605.031.A3,ra_modelo_cargado,qhashwa_checca,repetida,ok,2482.357,archivo_descargado
+2026-12-06T21:43:18.148743,20261206-214126,release,android BP2A.250605.031.A3,ra_ruta_modelo,qhashwa_checca,repetida,ok,5.713,archivo_descargado
+2026-12-06T21:43:18.160343,20261206-214126,release,android BP2A.250605.031.A3,ra_visor_montado,qhashwa_checca,repetida,ok,17.322,archivo_descargado
+2026-12-06T21:43:20.539915,20261206-214126,release,android BP2A.250605.031.A3,ra_modelo_cargado,qhashwa_checca,repetida,ok,2396.840,archivo_descargado
+2026-12-06T21:43:23.865649,20261206-214126,release,android BP2A.250605.031.A3,ra_ruta_modelo,qhashwa_checca,repetida,ok,4.849,archivo_descargado
+2026-12-06T21:43:23.870680,20261206-214126,release,android BP2A.250605.031.A3,ra_visor_montado,qhashwa_checca,repetida,ok,9.888,archivo_descargado
+2026-12-06T21:43:26.467228,20261206-214126,release,android BP2A.250605.031.A3,ra_modelo_cargado,qhashwa_checca,repetida,ok,2606.394,archivo_descargado
+2026-12-06T21:43:33.459604,20261206-214126,release,android BP2A.250605.031.A3,ra_ruta_modelo,qhashwa_checca,repetida,ok,5.527,archivo_descargado
+2026-12-06T21:43:33.470970,20261206-214126,release,android BP2A.250605.031.A3,ra_visor_montado,qhashwa_checca,repetida,ok,16.875,archivo_descargado
+2026-12-06T21:43:36.746649,20261206-214126,release,android BP2A.250605.031.A3,ra_modelo_cargado,qhashwa_checca,repetida,ok,3292.547,archivo_descargado
+2026-12-06T21:43:37.690757,20261206-214126,release,android BP2A.250605.031.A3,ra_ruta_modelo,qhashwa_checca,repetida,ok,4.987,archivo_descargado
+2026-12-06T21:43:37.699001,20261206-214126,release,android BP2A.250605.031.A3,ra_visor_montado,qhashwa_checca,repetida,ok,13.234,archivo_descargado
+2026-12-06T21:43:42.785802,20261206-214126,release,android BP2A.250605.031.A3,ra_modelo_cargado,qhashwa_checca,repetida,ok,5100.027,archivo_descargado
+2026-12-06T21:44:52.533981,20261206-214452,release,android BP2A.250605.031.A3,sesion_inicio,,,ok,,
+2026-12-06T21:44:52.657785,20261206-214452,release,android BP2A.250605.031.A3,catalogo_datos,disco,primera,ok,115.007,6 danzas
+2026-12-06T21:44:52.711577,20261206-214452,release,android BP2A.250605.031.A3,catalogo_datos,cache_memoria,primera,ok,0.001,6 danzas
+2026-12-06T21:44:52.804026,20261206-214452,release,android BP2A.250605.031.A3,catalogo_ui,primer_cuadro_con_datos,primera,ok,137.053,6 danzas
+2026-12-06T21:44:53.866183,20261206-214452,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Ubicacion/Listar,primera,ok,1206.564,HTTP 200; 1716 B
+2026-12-06T21:44:53.869016,20261206-214452,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Categoria/Listar,primera,ok,1209.957,HTTP 200; 512 B
+2026-12-06T21:44:53.873819,20261206-214452,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Multimedia/Listar,primera,ok,1214.436,HTTP 200; 5952 B
+2026-12-06T21:44:53.889282,20261206-214452,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Distrito/Listar,primera,ok,1229.366,HTTP 200; 6115 B
+2026-12-06T21:44:53.960838,20261206-214452,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Danza/Listar,primera,ok,1302.684,HTTP 200; 24786 B
+2026-12-06T21:44:53.980331,20261206-214452,release,android BP2A.250605.031.A3,catalogo_datos,remoto_segundo_plano,primera,ok,1322.293,6 danzas
+2026-12-06T21:48:08.675621,20261206-214808,release,android BP2A.250605.031.A3,sesion_inicio,,,ok,,
+2026-12-06T21:48:08.839254,20261206-214808,release,android BP2A.250605.031.A3,catalogo_datos,disco,primera,ok,153.307,6 danzas
+2026-12-06T21:48:08.861722,20261206-214808,release,android BP2A.250605.031.A3,catalogo_datos,cache_memoria,primera,ok,0.000,6 danzas
+2026-12-06T21:48:08.895555,20261206-214808,release,android BP2A.250605.031.A3,catalogo_ui,primer_cuadro_con_datos,primera,ok,51.435,6 danzas
+2026-12-06T21:48:13.118637,20261206-214808,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Multimedia/Listar,primera,ok,4278.879,HTTP 200; 5952 B
+2026-12-06T21:48:13.223881,20261206-214808,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Ubicacion/Listar,primera,ok,4384.179,HTTP 200; 1716 B
+2026-12-06T21:48:13.428436,20261206-214808,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Categoria/Listar,primera,ok,4588.526,HTTP 200; 512 B
+2026-12-06T21:48:14.090338,20261206-214808,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Distrito/Listar,primera,ok,5250.504,HTTP 200; 6115 B
+2026-12-06T21:48:14.534844,20261206-214808,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Danza/Listar,primera,ok,5695.460,HTTP 200; 24786 B
+2026-12-06T21:48:14.551296,20261206-214808,release,android BP2A.250605.031.A3,catalogo_datos,remoto_segundo_plano,primera,ok,5711.951,6 danzas
+2026-12-06T21:48:15.083111,20261206-214808,release,android BP2A.250605.031.A3,ra_ruta_modelo,alzados,primera,ok,33.904,archivo_descargado
+2026-12-06T21:48:15.086234,20261206-214808,release,android BP2A.250605.031.A3,ra_visor_montado,alzados,primera,ok,37.017,archivo_descargado
+2026-12-06T21:48:16.365612,20261206-214808,release,android BP2A.250605.031.A3,ra_modelo_cargado,alzados,primera,ok,1316.417,archivo_descargado
+2026-12-06T21:48:24.328894,20261206-214808,release,android BP2A.250605.031.A3,ra_ruta_modelo,alzados,repetida,ok,4.315,archivo_descargado
+2026-12-06T21:48:24.368794,20261206-214808,release,android BP2A.250605.031.A3,ra_visor_montado,alzados,repetida,ok,44.223,archivo_descargado
+2026-12-06T21:48:25.455493,20261206-214808,release,android BP2A.250605.031.A3,ra_modelo_cargado,alzados,repetida,ok,1130.894,archivo_descargado
+2026-12-06T21:48:30.439040,20261206-214808,release,android BP2A.250605.031.A3,ra_ruta_modelo,alzados,repetida,ok,9.482,archivo_descargado
+2026-12-06T21:48:30.471689,20261206-214808,release,android BP2A.250605.031.A3,ra_visor_montado,alzados,repetida,ok,42.075,archivo_descargado
+2026-12-06T21:48:32.026079,20261206-214808,release,android BP2A.250605.031.A3,ra_modelo_cargado,alzados,repetida,ok,1596.492,archivo_descargado
+2026-12-06T21:48:36.716905,20261206-214808,release,android BP2A.250605.031.A3,ra_ruta_modelo,alzados,repetida,ok,5.768,archivo_descargado
+2026-12-06T21:48:36.731770,20261206-214808,release,android BP2A.250605.031.A3,ra_visor_montado,alzados,repetida,ok,20.604,archivo_descargado
+2026-12-06T21:48:37.933412,20261206-214808,release,android BP2A.250605.031.A3,ra_modelo_cargado,alzados,repetida,ok,1222.258,archivo_descargado
+2026-12-06T21:48:43.873065,20261206-214808,release,android BP2A.250605.031.A3,ra_ruta_modelo,alzados,repetida,ok,6.192,archivo_descargado
+2026-12-06T21:48:43.879206,20261206-214808,release,android BP2A.250605.031.A3,ra_visor_montado,alzados,repetida,ok,12.350,archivo_descargado
+2026-12-06T21:48:45.176560,20261206-214808,release,android BP2A.250605.031.A3,ra_modelo_cargado,alzados,repetida,ok,1309.694,archivo_descargado
+2026-12-06T21:48:54.908195,20261206-214808,release,android BP2A.250605.031.A3,ra_ruta_modelo,alzados,repetida,ok,7.567,archivo_descargado
+2026-12-06T21:48:54.919688,20261206-214808,release,android BP2A.250605.031.A3,ra_visor_montado,alzados,repetida,ok,19.062,archivo_descargado
+2026-12-06T21:48:56.844931,20261206-214808,release,android BP2A.250605.031.A3,ra_modelo_cargado,alzados,repetida,ok,1944.255,archivo_descargado
+2026-12-06T21:49:20.018293,20261206-214808,release,android BP2A.250605.031.A3,ra_ruta_modelo,alzados,repetida,ok,6.742,archivo_descargado
+2026-12-06T21:49:20.035268,20261206-214808,release,android BP2A.250605.031.A3,ra_visor_montado,alzados,repetida,ok,23.713,archivo_descargado
+2026-12-06T21:49:22.422140,20261206-214808,release,android BP2A.250605.031.A3,ra_modelo_cargado,alzados,repetida,ok,2410.412,archivo_descargado
+2026-12-06T21:49:23.999735,20261206-214808,release,android BP2A.250605.031.A3,ra_ruta_modelo,alzados,repetida,ok,6.009,archivo_descargado
+2026-12-06T21:49:24.013232,20261206-214808,release,android BP2A.250605.031.A3,ra_visor_montado,alzados,repetida,ok,19.521,archivo_descargado
+2026-12-06T21:49:25.883169,20261206-214808,release,android BP2A.250605.031.A3,ra_modelo_cargado,alzados,repetida,ok,1889.402,archivo_descargado
+2026-12-06T21:49:26.829809,20261206-214808,release,android BP2A.250605.031.A3,ra_ruta_modelo,alzados,repetida,ok,4.924,archivo_descargado
+2026-12-06T21:49:26.834422,20261206-214808,release,android BP2A.250605.031.A3,ra_visor_montado,alzados,repetida,ok,9.519,archivo_descargado
+2026-12-06T21:49:28.582072,20261206-214808,release,android BP2A.250605.031.A3,ra_modelo_cargado,alzados,repetida,ok,1757.187,archivo_descargado
+2026-12-06T21:49:46.038653,20261206-214808,release,android BP2A.250605.031.A3,ra_ruta_modelo,alzados,repetida,ok,9.440,archivo_descargado
+2026-12-06T21:49:46.090102,20261206-214808,release,android BP2A.250605.031.A3,ra_visor_montado,alzados,repetida,ok,60.871,archivo_descargado
+2026-12-06T21:49:52.607443,20261206-214808,release,android BP2A.250605.031.A3,ra_ruta_modelo,alzados,repetida,ok,14.194,archivo_descargado
+2026-12-06T21:49:52.619155,20261206-214808,release,android BP2A.250605.031.A3,ra_visor_montado,alzados,repetida,ok,25.955,archivo_descargado
+2026-12-06T21:49:54.743598,20261206-214808,release,android BP2A.250605.031.A3,ra_ruta_modelo,alzados,repetida,ok,4.162,archivo_descargado
+2026-12-06T21:49:54.755132,20261206-214808,release,android BP2A.250605.031.A3,ra_visor_montado,alzados,repetida,ok,15.712,archivo_descargado
+2026-12-06T21:49:56.871452,20261206-214808,release,android BP2A.250605.031.A3,ra_ruta_modelo,alzados,repetida,ok,11.333,archivo_descargado
+2026-12-06T21:49:56.890365,20261206-214808,release,android BP2A.250605.031.A3,ra_visor_montado,alzados,repetida,ok,30.254,archivo_descargado
+2026-12-06T21:49:57.107948,20261206-214808,release,android BP2A.250605.031.A3,error_no_capturado,,,error,,Null check operator used on a null value
+2026-12-06T21:50:01.817973,20261206-214808,release,android BP2A.250605.031.A3,ra_modelo_cargado,alzados,repetida,ok,4957.913,archivo_descargado
+2026-12-06T21:50:08.683307,20261206-214808,release,android BP2A.250605.031.A3,ra_ruta_modelo,alzados,repetida,ok,6.781,archivo_descargado
+2026-12-06T21:50:08.691011,20261206-214808,release,android BP2A.250605.031.A3,ra_visor_montado,alzados,repetida,ok,14.499,archivo_descargado
+2026-12-06T21:50:11.078463,20261206-214808,release,android BP2A.250605.031.A3,ra_modelo_cargado,alzados,repetida,ok,2401.923,archivo_descargado
+2026-12-06T21:50:13.396865,20261206-214808,release,android BP2A.250605.031.A3,ra_ruta_modelo,alzados,repetida,ok,8.558,archivo_descargado
+2026-12-06T21:50:13.406257,20261206-214808,release,android BP2A.250605.031.A3,ra_visor_montado,alzados,repetida,ok,17.907,archivo_descargado
+2026-12-06T21:50:16.306302,20261206-214808,release,android BP2A.250605.031.A3,ra_modelo_cargado,alzados,repetida,ok,2918.063,archivo_descargado
+2026-12-06T21:51:29.997321,20261206-215129,release,android BP2A.250605.031.A3,sesion_inicio,,,ok,,
+2026-12-06T21:51:30.088208,20261206-215129,release,android BP2A.250605.031.A3,catalogo_datos,disco,primera,ok,70.149,6 danzas
+2026-12-06T21:51:30.864999,20261206-215129,release,android BP2A.250605.031.A3,catalogo_datos,cache_memoria,primera,ok,0.000,6 danzas
+2026-12-06T21:51:30.895103,20261206-215129,release,android BP2A.250605.031.A3,catalogo_ui,primer_cuadro_con_datos,primera,ok,51.336,6 danzas
+2026-12-06T21:51:31.340653,20261206-215129,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Categoria/Listar,primera,ok,1251.339,HTTP 200; 512 B
+2026-12-06T21:51:31.345463,20261206-215129,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Distrito/Listar,primera,ok,1256.060,HTTP 200; 6115 B
+2026-12-06T21:51:31.345792,20261206-215129,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Ubicacion/Listar,primera,ok,1256.695,HTTP 200; 1716 B
+2026-12-06T21:51:31.359793,20261206-215129,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Multimedia/Listar,primera,ok,1270.592,HTTP 200; 5952 B
+2026-12-06T21:51:31.440979,20261206-215129,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Danza/Listar,primera,ok,1352.614,HTTP 200; 24786 B
+2026-12-06T21:51:31.451472,20261206-215129,release,android BP2A.250605.031.A3,catalogo_datos,remoto_segundo_plano,primera,ok,1363.136,6 danzas
+2026-12-06T21:51:32.812661,20261206-215129,release,android BP2A.250605.031.A3,ra_ruta_modelo,alzados,primera,ok,30.080,archivo_descargado
+2026-12-06T21:51:32.817346,20261206-215129,release,android BP2A.250605.031.A3,ra_visor_montado,alzados,primera,ok,34.884,archivo_descargado
+2026-12-06T21:51:34.331692,20261206-215129,release,android BP2A.250605.031.A3,ra_modelo_cargado,alzados,primera,ok,1549.211,archivo_descargado
+2026-12-06T21:51:41.134682,20261206-215129,release,android BP2A.250605.031.A3,ra_ruta_modelo,alzados,repetida,ok,5.094,archivo_descargado
+2026-12-06T21:51:41.179250,20261206-215129,release,android BP2A.250605.031.A3,ra_visor_montado,alzados,repetida,ok,49.684,archivo_descargado
+2026-12-06T21:51:42.636575,20261206-215129,release,android BP2A.250605.031.A3,ra_modelo_cargado,alzados,repetida,ok,1506.976,archivo_descargado
+2026-12-06T21:52:14.042711,20261206-215129,release,android BP2A.250605.031.A3,ra_ruta_modelo,alzados,repetida,ok,5.937,archivo_descargado
+2026-12-06T21:52:14.057155,20261206-215129,release,android BP2A.250605.031.A3,ra_visor_montado,alzados,repetida,ok,20.333,archivo_descargado
+2026-12-06T21:52:15.259342,20261206-215129,release,android BP2A.250605.031.A3,ra_modelo_cargado,alzados,repetida,ok,1222.583,archivo_descargado
+2026-12-06T21:52:29.381299,20261206-215129,release,android BP2A.250605.031.A3,ra_ruta_modelo,alzados,repetida,ok,4.892,archivo_descargado
+2026-12-06T21:52:29.427620,20261206-215129,release,android BP2A.250605.031.A3,ra_visor_montado,alzados,repetida,ok,51.215,archivo_descargado
+2026-12-06T21:52:30.939370,20261206-215129,release,android BP2A.250605.031.A3,ra_modelo_cargado,alzados,repetida,ok,1562.982,archivo_descargado
+2026-12-06T21:52:31.781538,20261206-215129,release,android BP2A.250605.031.A3,ra_ruta_modelo,alzados,repetida,ok,6.305,archivo_descargado
+2026-12-06T21:52:31.792632,20261206-215129,release,android BP2A.250605.031.A3,ra_visor_montado,alzados,repetida,ok,17.349,archivo_descargado
+2026-12-06T21:52:33.543914,20261206-215129,release,android BP2A.250605.031.A3,ra_ruta_modelo,alzados,repetida,ok,7.402,archivo_descargado
+2026-12-06T21:52:33.575382,20261206-215129,release,android BP2A.250605.031.A3,ra_visor_montado,alzados,repetida,ok,38.884,archivo_descargado
+2026-12-06T21:52:34.792446,20261206-215129,release,android BP2A.250605.031.A3,ra_modelo_cargado,alzados,repetida,ok,1255.953,archivo_descargado
+2026-12-06T21:52:49.959197,20261206-215129,release,android BP2A.250605.031.A3,ra_ruta_modelo,alzados,repetida,ok,13.136,archivo_descargado
+2026-12-06T21:52:49.986781,20261206-215129,release,android BP2A.250605.031.A3,ra_visor_montado,alzados,repetida,ok,40.704,archivo_descargado
+2026-12-06T21:52:51.296815,20261206-215129,release,android BP2A.250605.031.A3,ra_modelo_cargado,alzados,repetida,ok,1350.780,archivo_descargado
+2026-12-06T21:53:08.631956,20261206-215129,release,android BP2A.250605.031.A3,ra_ruta_modelo,alzados,repetida,ok,6.801,archivo_descargado
+2026-12-06T21:53:08.699549,20261206-215129,release,android BP2A.250605.031.A3,ra_visor_montado,alzados,repetida,ok,74.374,archivo_descargado
+2026-12-06T21:53:10.575671,20261206-215129,release,android BP2A.250605.031.A3,ra_modelo_cargado,alzados,repetida,ok,1950.450,archivo_descargado
+2026-12-06T21:53:17.195107,20261206-215129,release,android BP2A.250605.031.A3,ra_ruta_modelo,alzados,repetida,ok,7.004,archivo_descargado
+2026-12-06T21:53:17.208326,20261206-215129,release,android BP2A.250605.031.A3,ra_visor_montado,alzados,repetida,ok,20.221,archivo_descargado
+2026-12-06T21:53:19.137916,20261206-215129,release,android BP2A.250605.031.A3,ra_modelo_cargado,alzados,repetida,ok,1949.762,archivo_descargado
+2026-12-06T21:54:47.919215,20261206-215447,release,android BP2A.250605.031.A3,sesion_inicio,,,ok,,
+2026-12-06T21:54:48.028451,20261206-215447,release,android BP2A.250605.031.A3,catalogo_datos,disco,primera,ok,100.593,6 danzas
+2026-12-06T21:54:48.086597,20261206-215447,release,android BP2A.250605.031.A3,catalogo_datos,cache_memoria,primera,ok,0.000,6 danzas
+2026-12-06T21:54:48.187211,20261206-215447,release,android BP2A.250605.031.A3,catalogo_ui,primer_cuadro_con_datos,primera,ok,145.871,6 danzas
+2026-12-06T21:54:48.767693,20261206-215447,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Multimedia/Listar,primera,ok,737.779,HTTP 200; 5952 B
+2026-12-06T21:54:48.802439,20261206-215447,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Ubicacion/Listar,primera,ok,772.632,HTTP 200; 1716 B
+2026-12-06T21:54:48.928300,20261206-215447,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Categoria/Listar,primera,ok,898.311,HTTP 200; 512 B
+2026-12-06T21:54:48.961402,20261206-215447,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Distrito/Listar,primera,ok,931.370,HTTP 200; 6115 B
+2026-12-06T21:54:49.073125,20261206-215447,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Danza/Listar,primera,ok,1044.333,HTTP 200; 24786 B
+2026-12-06T21:54:49.096379,20261206-215447,release,android BP2A.250605.031.A3,catalogo_datos,remoto_segundo_plano,primera,ok,1067.734,6 danzas
+2026-12-06T21:54:52.079393,20261206-215447,release,android BP2A.250605.031.A3,catalogo_datos,cache_memoria,repetida,ok,0.000,6 danzas
+2026-12-06T21:54:59.538896,20261206-215447,release,android BP2A.250605.031.A3,ra_ruta_modelo,alzados,primera,ok,4.980,archivo_descargado
+2026-12-06T21:54:59.571698,20261206-215447,release,android BP2A.250605.031.A3,ra_visor_montado,alzados,primera,ok,37.779,archivo_descargado
+2026-12-06T21:55:00.772131,20261206-215447,release,android BP2A.250605.031.A3,ra_modelo_cargado,alzados,primera,ok,1238.157,archivo_descargado
+2026-12-06T21:55:04.780047,20261206-215447,release,android BP2A.250605.031.A3,ra_ruta_modelo,alzados,repetida,ok,9.564,archivo_descargado
+2026-12-06T21:55:04.795039,20261206-215447,release,android BP2A.250605.031.A3,ra_visor_montado,alzados,repetida,ok,24.466,archivo_descargado
+2026-12-06T21:55:06.027642,20261206-215447,release,android BP2A.250605.031.A3,ra_modelo_cargado,alzados,repetida,ok,1257.215,archivo_descargado
+2026-12-06T21:55:13.256423,20261206-215447,release,android BP2A.250605.031.A3,ra_ruta_modelo,alzados,repetida,ok,11.704,archivo_descargado
+2026-12-06T21:55:13.265426,20261206-215447,release,android BP2A.250605.031.A3,ra_visor_montado,alzados,repetida,ok,20.815,archivo_descargado
+2026-12-06T21:55:14.903777,20261206-215447,release,android BP2A.250605.031.A3,ra_modelo_cargado,alzados,repetida,ok,1659.178,archivo_descargado
+2026-12-06T21:55:37.297320,20261206-215447,release,android BP2A.250605.031.A3,ra_ruta_modelo,alzados,repetida,ok,14.913,archivo_descargado
+2026-12-06T21:55:37.307120,20261206-215447,release,android BP2A.250605.031.A3,ra_visor_montado,alzados,repetida,ok,24.727,archivo_descargado
+2026-12-06T21:55:39.384340,20261206-215447,release,android BP2A.250605.031.A3,ra_modelo_cargado,alzados,repetida,ok,2101.969,archivo_descargado
+2026-12-06T21:55:53.673494,20261206-215447,release,android BP2A.250605.031.A3,ra_ruta_modelo,alzados,repetida,ok,4.864,archivo_descargado
+2026-12-06T21:55:53.765270,20261206-215447,release,android BP2A.250605.031.A3,ra_visor_montado,alzados,repetida,ok,96.649,archivo_descargado
+2026-12-06T21:55:56.024208,20261206-215447,release,android BP2A.250605.031.A3,ra_modelo_cargado,alzados,repetida,ok,2355.390,archivo_descargado
+2026-12-06T21:55:56.290363,20261206-215447,release,android BP2A.250605.031.A3,ra_ruta_modelo,alzados,repetida,ok,6.872,archivo_descargado
+2026-12-06T21:55:56.298384,20261206-215447,release,android BP2A.250605.031.A3,ra_visor_montado,alzados,repetida,ok,14.909,archivo_descargado
+2026-12-06T21:55:58.386160,20261206-215447,release,android BP2A.250605.031.A3,ra_modelo_cargado,alzados,repetida,ok,2102.550,archivo_descargado
+2026-12-06T21:56:16.662757,20261206-215447,release,android BP2A.250605.031.A3,ra_ruta_modelo,alzados,repetida,ok,12.049,archivo_descargado
+2026-12-06T21:56:16.673144,20261206-215447,release,android BP2A.250605.031.A3,ra_visor_montado,alzados,repetida,ok,22.438,archivo_descargado
+2026-12-06T21:56:58.206268,20261206-215447,release,android BP2A.250605.031.A3,ra_ruta_modelo,alzados,repetida,ok,4.798,archivo_descargado
+2026-12-06T21:56:58.211085,20261206-215447,release,android BP2A.250605.031.A3,ra_visor_montado,alzados,repetida,ok,9.587,archivo_descargado
+2026-12-06T21:57:00.887498,20261206-215447,release,android BP2A.250605.031.A3,ra_ruta_modelo,alzados,repetida,ok,5.507,archivo_descargado
+2026-12-06T21:57:00.899897,20261206-215447,release,android BP2A.250605.031.A3,ra_visor_montado,alzados,repetida,ok,17.934,archivo_descargado
+2026-12-06T21:57:00.924869,20261206-215447,release,android BP2A.250605.031.A3,ra_modelo_cargado,alzados,repetida,ok,2723.384,archivo_descargado
+2026-12-06T21:57:03.312007,20261206-215447,release,android BP2A.250605.031.A3,ra_modelo_cargado,alzados,repetida,ok,2429.966,archivo_descargado
+2026-12-06T21:58:13.325611,20261206-215813,release,android BP2A.250605.031.A3,sesion_inicio,,,ok,,
+2026-12-06T21:58:13.502890,20261206-215813,release,android BP2A.250605.031.A3,catalogo_datos,disco,primera,ok,168.258,6 danzas
+2026-12-06T21:58:13.539421,20261206-215813,release,android BP2A.250605.031.A3,catalogo_datos,cache_memoria,primera,ok,0.000,6 danzas
+2026-12-06T21:58:13.655641,20261206-215813,release,android BP2A.250605.031.A3,catalogo_ui,primer_cuadro_con_datos,primera,ok,149.107,6 danzas
+2026-12-06T21:58:14.412412,20261206-215813,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Multimedia/Listar,primera,ok,908.861,HTTP 200; 5952 B
+2026-12-06T21:58:14.459223,20261206-215813,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Categoria/Listar,primera,ok,955.655,HTTP 200; 512 B
+2026-12-06T21:58:14.461856,20261206-215813,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Distrito/Listar,primera,ok,958.256,HTTP 200; 6115 B
+2026-12-06T21:58:14.462181,20261206-215813,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Ubicacion/Listar,primera,ok,958.723,HTTP 200; 1716 B
+2026-12-06T21:58:14.557213,20261206-215813,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Danza/Listar,primera,ok,1054.198,HTTP 200; 24786 B
+2026-12-06T21:58:14.561754,20261206-215813,release,android BP2A.250605.031.A3,catalogo_datos,remoto_segundo_plano,primera,ok,1058.760,6 danzas
+2026-12-06T21:58:16.624365,20261206-215816,release,android BP2A.250605.031.A3,sesion_inicio,,,ok,,
+2026-12-06T21:58:16.726364,20261206-215816,release,android BP2A.250605.031.A3,catalogo_datos,disco,primera,ok,81.412,6 danzas
+2026-12-06T21:58:16.749561,20261206-215816,release,android BP2A.250605.031.A3,catalogo_datos,cache_memoria,primera,ok,0.000,6 danzas
+2026-12-06T21:58:17.026080,20261206-215816,release,android BP2A.250605.031.A3,catalogo_ui,primer_cuadro_con_datos,primera,ok,297.219,6 danzas
+2026-12-06T21:58:17.524003,20261206-215816,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Ubicacion/Listar,primera,ok,797.171,HTTP 200; 1716 B
+2026-12-06T21:58:17.635573,20261206-215816,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Multimedia/Listar,primera,ok,908.650,HTTP 200; 5952 B
+2026-12-06T21:58:17.648631,20261206-215816,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Categoria/Listar,primera,ok,921.646,HTTP 200; 512 B
+2026-12-06T21:58:17.673326,20261206-215816,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Distrito/Listar,primera,ok,946.369,HTTP 200; 6115 B
+2026-12-06T21:58:17.742358,20261206-215816,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Danza/Listar,primera,ok,1015.865,HTTP 200; 24786 B
+2026-12-06T21:58:17.748751,20261206-215816,release,android BP2A.250605.031.A3,catalogo_datos,remoto_segundo_plano,primera,ok,1022.288,6 danzas
+2026-12-06T21:58:34.634585,20261206-215816,release,android BP2A.250605.031.A3,ra_ruta_modelo,tupay,primera,ok,8.074,archivo_descargado
+2026-12-06T21:58:34.661340,20261206-215816,release,android BP2A.250605.031.A3,ra_visor_montado,tupay,primera,ok,34.842,archivo_descargado
+2026-12-06T21:58:35.798665,20261206-215816,release,android BP2A.250605.031.A3,ra_modelo_cargado,tupay,primera,ok,1172.156,archivo_descargado
+2026-12-06T21:58:41.924357,20261206-215816,release,android BP2A.250605.031.A3,ra_ruta_modelo,tupay,repetida,ok,6.732,archivo_descargado
+2026-12-06T21:58:41.952117,20261206-215816,release,android BP2A.250605.031.A3,ra_visor_montado,tupay,repetida,ok,34.502,archivo_descargado
+2026-12-06T21:58:42.868626,20261206-215816,release,android BP2A.250605.031.A3,ra_modelo_cargado,tupay,repetida,ok,950.973,archivo_descargado
+2026-12-06T21:58:59.390452,20261206-215816,release,android BP2A.250605.031.A3,ra_ruta_modelo,tupay,repetida,ok,4.299,archivo_descargado
+2026-12-06T21:58:59.394702,20261206-215816,release,android BP2A.250605.031.A3,ra_visor_montado,tupay,repetida,ok,8.554,archivo_descargado
+2026-12-06T21:59:00.592862,20261206-215816,release,android BP2A.250605.031.A3,ra_modelo_cargado,tupay,repetida,ok,1206.732,archivo_descargado
+2026-12-06T21:59:10.902492,20261206-215816,release,android BP2A.250605.031.A3,ra_ruta_modelo,tupay,repetida,ok,7.368,archivo_descargado
+2026-12-06T21:59:10.928444,20261206-215816,release,android BP2A.250605.031.A3,ra_visor_montado,tupay,repetida,ok,33.381,archivo_descargado
+2026-12-06T21:59:12.085275,20261206-215816,release,android BP2A.250605.031.A3,ra_modelo_cargado,tupay,repetida,ok,1190.222,archivo_descargado
+2026-12-06T21:59:32.785744,20261206-215816,release,android BP2A.250605.031.A3,ra_ruta_modelo,tupay,repetida,ok,5.544,archivo_descargado
+2026-12-06T21:59:32.818676,20261206-215816,release,android BP2A.250605.031.A3,ra_visor_montado,tupay,repetida,ok,38.471,archivo_descargado
+2026-12-06T21:59:34.000395,20261206-215816,release,android BP2A.250605.031.A3,ra_modelo_cargado,tupay,repetida,ok,1220.171,archivo_descargado
+2026-12-06T21:59:58.604391,20261206-215816,release,android BP2A.250605.031.A3,ra_ruta_modelo,tupay,repetida,ok,8.571,archivo_descargado
+2026-12-06T21:59:58.672704,20261206-215816,release,android BP2A.250605.031.A3,ra_visor_montado,tupay,repetida,ok,76.651,archivo_descargado
+2026-12-06T22:00:00.220895,20261206-215816,release,android BP2A.250605.031.A3,ra_modelo_cargado,tupay,repetida,ok,1624.874,archivo_descargado
+2026-12-06T22:00:13.629990,20261206-215816,release,android BP2A.250605.031.A3,ra_ruta_modelo,tupay,repetida,ok,8.641,archivo_descargado
+2026-12-06T22:00:13.686268,20261206-215816,release,android BP2A.250605.031.A3,ra_visor_montado,tupay,repetida,ok,64.817,archivo_descargado
+2026-12-06T22:00:15.277825,20261206-215816,release,android BP2A.250605.031.A3,ra_modelo_cargado,tupay,repetida,ok,1656.494,archivo_descargado
+2026-12-06T22:00:25.416713,20261206-215816,release,android BP2A.250605.031.A3,ra_ruta_modelo,tupay,repetida,ok,5.959,archivo_descargado
+2026-12-06T22:00:25.422546,20261206-215816,release,android BP2A.250605.031.A3,ra_visor_montado,tupay,repetida,ok,11.804,archivo_descargado
+2026-12-06T22:00:27.387501,20261206-215816,release,android BP2A.250605.031.A3,ra_modelo_cargado,tupay,repetida,ok,1976.743,archivo_descargado
+2026-12-06T22:01:37.887481,20261206-220137,release,android BP2A.250605.031.A3,sesion_inicio,,,ok,,
+2026-12-06T22:01:38.206843,20261206-220137,release,android BP2A.250605.031.A3,catalogo_datos,disco,primera,ok,308.621,6 danzas
+2026-12-06T22:01:38.248201,20261206-220137,release,android BP2A.250605.031.A3,catalogo_datos,cache_memoria,primera,ok,0.000,6 danzas
+2026-12-06T22:01:38.329578,20261206-220137,release,android BP2A.250605.031.A3,catalogo_ui,primer_cuadro_con_datos,primera,ok,118.703,6 danzas
+2026-12-06T22:01:39.403142,20261206-220137,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Multimedia/Listar,primera,ok,1195.532,HTTP 200; 5952 B
+2026-12-06T22:01:39.416530,20261206-220137,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Distrito/Listar,primera,ok,1208.813,HTTP 200; 6115 B
+2026-12-06T22:01:39.419878,20261206-220137,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Ubicacion/Listar,primera,ok,1212.342,HTTP 200; 1716 B
+2026-12-06T22:01:39.424690,20261206-220137,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Categoria/Listar,primera,ok,1216.936,HTTP 200; 512 B
+2026-12-06T22:01:39.459565,20261206-220137,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Danza/Listar,primera,ok,1252.578,HTTP 200; 24786 B
+2026-12-06T22:01:39.465341,20261206-220137,release,android BP2A.250605.031.A3,catalogo_datos,remoto_segundo_plano,primera,ok,1258.377,6 danzas
+2026-12-06T22:01:46.250344,20261206-220137,release,android BP2A.250605.031.A3,ra_ruta_modelo,qhashwa_checca,primera,ok,6.213,archivo_descargado
+2026-12-06T22:01:46.282675,20261206-220137,release,android BP2A.250605.031.A3,ra_visor_montado,qhashwa_checca,primera,ok,38.537,archivo_descargado
+2026-12-06T22:01:47.913905,20261206-220137,release,android BP2A.250605.031.A3,ra_modelo_cargado,qhashwa_checca,primera,ok,1669.750,archivo_descargado
+2026-12-06T22:02:03.627998,20261206-220137,release,android BP2A.250605.031.A3,ra_ruta_modelo,qhashwa_checca,repetida,ok,10.200,archivo_descargado
+2026-12-06T22:02:03.646610,20261206-220137,release,android BP2A.250605.031.A3,ra_visor_montado,qhashwa_checca,repetida,ok,28.681,archivo_descargado
+2026-12-06T22:02:05.295799,20261206-220137,release,android BP2A.250605.031.A3,ra_modelo_cargado,qhashwa_checca,repetida,ok,1678.018,archivo_descargado
+2026-12-06T22:02:08.495664,20261206-220137,release,android BP2A.250605.031.A3,ra_ruta_modelo,qhashwa_checca,repetida,ok,17.303,archivo_descargado
+2026-12-06T22:02:08.515988,20261206-220137,release,android BP2A.250605.031.A3,ra_visor_montado,qhashwa_checca,repetida,ok,37.526,archivo_descargado
+2026-12-06T22:02:09.869635,20261206-220137,release,android BP2A.250605.031.A3,ra_modelo_cargado,qhashwa_checca,repetida,ok,1391.284,archivo_descargado
+2026-12-06T22:02:14.493712,20261206-220137,release,android BP2A.250605.031.A3,ra_ruta_modelo,qhashwa_checca,repetida,ok,4.761,archivo_descargado
+2026-12-06T22:02:14.566172,20261206-220137,release,android BP2A.250605.031.A3,ra_visor_montado,qhashwa_checca,repetida,ok,77.235,archivo_descargado
+2026-12-06T22:02:15.877444,20261206-220137,release,android BP2A.250605.031.A3,ra_modelo_cargado,qhashwa_checca,repetida,ok,1388.508,archivo_descargado
+2026-12-06T22:02:23.858540,20261206-220137,release,android BP2A.250605.031.A3,ra_ruta_modelo,qhashwa_checca,repetida,ok,4.214,archivo_descargado
+2026-12-06T22:02:23.868329,20261206-220137,release,android BP2A.250605.031.A3,ra_visor_montado,qhashwa_checca,repetida,ok,13.998,archivo_descargado
+2026-12-06T22:02:25.572903,20261206-220137,release,android BP2A.250605.031.A3,ra_modelo_cargado,qhashwa_checca,repetida,ok,1718.558,archivo_descargado
+2026-12-06T22:02:37.501637,20261206-220137,release,android BP2A.250605.031.A3,ra_ruta_modelo,qhashwa_checca,repetida,ok,12.155,archivo_descargado
+2026-12-06T22:02:37.513680,20261206-220137,release,android BP2A.250605.031.A3,ra_visor_montado,qhashwa_checca,repetida,ok,24.305,archivo_descargado
+2026-12-06T22:02:39.648729,20261206-220137,release,android BP2A.250605.031.A3,ra_modelo_cargado,qhashwa_checca,repetida,ok,2159.148,archivo_descargado
+2026-12-06T22:03:18.331457,20261206-220137,release,android BP2A.250605.031.A3,ra_ruta_modelo,qhashwa_checca,repetida,ok,10.555,archivo_descargado
+2026-12-06T22:03:18.344213,20261206-220137,release,android BP2A.250605.031.A3,ra_visor_montado,qhashwa_checca,repetida,ok,23.381,archivo_descargado
+2026-12-06T22:03:19.989129,20261206-220137,release,android BP2A.250605.031.A3,ra_modelo_cargado,qhashwa_checca,repetida,ok,1668.302,archivo_descargado
+2026-12-06T22:03:29.283516,20261206-220137,release,android BP2A.250605.031.A3,ra_ruta_modelo,qhashwa_checca,repetida,ok,13.438,archivo_descargado
+2026-12-06T22:03:29.292703,20261206-220137,release,android BP2A.250605.031.A3,ra_visor_montado,qhashwa_checca,repetida,ok,22.696,archivo_descargado
+2026-12-06T22:05:04.346374,20261206-220504,release,android BP2A.250605.031.A3,sesion_inicio,,,ok,,
+2026-12-06T22:05:04.495259,20261206-220504,release,android BP2A.250605.031.A3,catalogo_datos,disco,primera,ok,141.719,6 danzas
+2026-12-06T22:05:04.525368,20261206-220504,release,android BP2A.250605.031.A3,catalogo_datos,cache_memoria,primera,ok,0.000,6 danzas
+2026-12-06T22:05:04.579776,20261206-220504,release,android BP2A.250605.031.A3,catalogo_ui,primer_cuadro_con_datos,primera,ok,74.921,6 danzas
+2026-12-06T22:05:06.278479,20261206-220504,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Distrito/Listar,primera,ok,1782.681,HTTP 200; 6115 B
+2026-12-06T22:05:06.415991,20261206-220504,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Categoria/Listar,primera,ok,1920.207,HTTP 200; 512 B
+2026-12-06T22:05:06.421762,20261206-220504,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Multimedia/Listar,primera,ok,1926.013,HTTP 200; 5952 B
+2026-12-06T22:05:06.422663,20261206-220504,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Ubicacion/Listar,primera,ok,1926.974,HTTP 200; 1716 B
+2026-12-06T22:05:06.546853,20261206-220504,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Danza/Listar,primera,ok,2051.459,HTTP 200; 24786 B
+2026-12-06T22:05:06.551495,20261206-220504,release,android BP2A.250605.031.A3,catalogo_datos,remoto_segundo_plano,primera,ok,2056.138,6 danzas
+2026-12-06T22:05:07.688190,20261206-220504,release,android BP2A.250605.031.A3,ra_ruta_modelo,qanchi_mamuera,primera,ok,71.826,archivo_descargado
+2026-12-06T22:05:07.693569,20261206-220504,release,android BP2A.250605.031.A3,ra_visor_montado,qanchi_mamuera,primera,ok,77.234,archivo_descargado
+2026-12-06T22:05:09.089738,20261206-220504,release,android BP2A.250605.031.A3,ra_modelo_cargado,qanchi_mamuera,primera,ok,1473.336,archivo_descargado
+2026-12-06T22:05:36.448885,20261206-220504,release,android BP2A.250605.031.A3,ra_ruta_modelo,qanchi_mamuera,repetida,ok,5.312,archivo_descargado
+2026-12-06T22:05:36.493085,20261206-220504,release,android BP2A.250605.031.A3,ra_visor_montado,qanchi_mamuera,repetida,ok,49.521,archivo_descargado
+2026-12-06T22:05:38.069791,20261206-220504,release,android BP2A.250605.031.A3,ra_ruta_modelo,qanchi_mamuera,repetida,ok,5.439,archivo_descargado
+2026-12-06T22:05:38.109157,20261206-220504,release,android BP2A.250605.031.A3,ra_modelo_cargado,qanchi_mamuera,repetida,ok,1665.590,archivo_descargado
+2026-12-06T22:05:38.112498,20261206-220504,release,android BP2A.250605.031.A3,ra_visor_montado,qanchi_mamuera,repetida,ok,48.097,archivo_descargado
+2026-12-06T22:05:40.123399,20261206-220504,release,android BP2A.250605.031.A3,ra_modelo_cargado,qanchi_mamuera,repetida,ok,2058.962,archivo_descargado
+2026-12-06T22:06:06.022957,20261206-220504,release,android BP2A.250605.031.A3,ra_ruta_modelo,qanchi_mamuera,repetida,ok,3.779,archivo_descargado
+2026-12-06T22:06:06.032145,20261206-220504,release,android BP2A.250605.031.A3,ra_visor_montado,qanchi_mamuera,repetida,ok,12.906,archivo_descargado
+2026-12-06T22:06:08.237456,20261206-220504,release,android BP2A.250605.031.A3,ra_modelo_cargado,qanchi_mamuera,repetida,ok,2218.121,archivo_descargado
+2026-12-06T22:06:25.127081,20261206-220504,release,android BP2A.250605.031.A3,ra_ruta_modelo,qanchi_mamuera,repetida,ok,4.464,archivo_descargado
+2026-12-06T22:06:25.131973,20261206-220504,release,android BP2A.250605.031.A3,ra_visor_montado,qanchi_mamuera,repetida,ok,9.334,archivo_descargado
+2026-12-06T22:06:26.830671,20261206-220504,release,android BP2A.250605.031.A3,ra_modelo_cargado,qanchi_mamuera,repetida,ok,1708.060,archivo_descargado
+2026-12-06T22:06:36.966996,20261206-220504,release,android BP2A.250605.031.A3,ra_ruta_modelo,qanchi_mamuera,repetida,ok,4.734,archivo_descargado
+2026-12-06T22:06:36.998629,20261206-220504,release,android BP2A.250605.031.A3,ra_visor_montado,qanchi_mamuera,repetida,ok,36.325,archivo_descargado
+2026-12-06T22:06:38.875010,20261206-220504,release,android BP2A.250605.031.A3,ra_modelo_cargado,qanchi_mamuera,repetida,ok,1912.701,archivo_descargado
+2026-12-06T22:06:49.552837,20261206-220504,release,android BP2A.250605.031.A3,ra_ruta_modelo,qanchi_mamuera,repetida,ok,5.709,archivo_descargado
+2026-12-06T22:06:49.573151,20261206-220504,release,android BP2A.250605.031.A3,ra_visor_montado,qanchi_mamuera,repetida,ok,26.008,archivo_descargado
+2026-12-06T22:06:51.900679,20261206-220504,release,android BP2A.250605.031.A3,ra_modelo_cargado,qanchi_mamuera,repetida,ok,2353.530,archivo_descargado
+2026-12-06T22:06:58.902059,20261206-220504,release,android BP2A.250605.031.A3,ra_ruta_modelo,qanchi_mamuera,repetida,ok,6.416,archivo_descargado
+2026-12-06T22:06:58.913648,20261206-220504,release,android BP2A.250605.031.A3,ra_visor_montado,qanchi_mamuera,repetida,ok,18.033,archivo_descargado
+2026-12-06T22:07:01.915080,20261206-220504,release,android BP2A.250605.031.A3,ra_modelo_cargado,qanchi_mamuera,repetida,ok,3019.337,archivo_descargado
+2026-12-06T22:07:11.682917,20261206-220504,release,android BP2A.250605.031.A3,ra_ruta_modelo,qanchi_mamuera,repetida,ok,7.578,archivo_descargado
+2026-12-06T22:07:11.693235,20261206-220504,release,android BP2A.250605.031.A3,ra_visor_montado,qanchi_mamuera,repetida,ok,17.913,archivo_descargado
+2026-12-06T22:07:14.279074,20261206-220504,release,android BP2A.250605.031.A3,ra_modelo_cargado,qanchi_mamuera,repetida,ok,2603.781,archivo_descargado
+2026-12-06T22:08:30.066581,20261206-220830,release,android BP2A.250605.031.A3,sesion_inicio,,,ok,,
+2026-12-06T22:08:30.300885,20261206-220830,release,android BP2A.250605.031.A3,catalogo_datos,disco,primera,ok,225.437,6 danzas
+2026-12-06T22:08:30.329147,20261206-220830,release,android BP2A.250605.031.A3,catalogo_datos,cache_memoria,primera,ok,0.000,6 danzas
+2026-12-06T22:08:30.377275,20261206-220830,release,android BP2A.250605.031.A3,catalogo_ui,primer_cuadro_con_datos,primera,ok,72.691,6 danzas
+2026-12-06T22:08:31.228546,20261206-220830,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Multimedia/Listar,primera,ok,927.049,HTTP 200; 5952 B
+2026-12-06T22:08:31.263187,20261206-220830,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Distrito/Listar,primera,ok,961.685,HTTP 200; 6115 B
+2026-12-06T22:08:31.285302,20261206-220830,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Ubicacion/Listar,primera,ok,983.908,HTTP 200; 1716 B
+2026-12-06T22:08:31.286316,20261206-220830,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Categoria/Listar,primera,ok,984.831,HTTP 200; 512 B
+2026-12-06T22:08:31.370142,20261206-220830,release,android BP2A.250605.031.A3,backend_dispositivo,/api/Danza/Listar,primera,ok,1069.118,HTTP 200; 24786 B
+2026-12-06T22:08:31.375322,20261206-220830,release,android BP2A.250605.031.A3,catalogo_datos,remoto_segundo_plano,primera,ok,1074.328,6 danzas
+2026-12-06T22:08:33.039133,20261206-220830,release,android BP2A.250605.031.A3,catalogo_datos,cache_memoria,repetida,ok,0.001,6 danzas
+2026-12-06T22:09:02.208710,20261206-220830,release,android BP2A.250605.031.A3,ra_ruta_modelo,alzados,primera,ok,6.178,archivo_descargado
+2026-12-06T22:09:02.238698,20261206-220830,release,android BP2A.250605.031.A3,ra_visor_montado,alzados,primera,ok,36.171,archivo_descargado
+2026-12-06T22:09:03.477650,20261206-220830,release,android BP2A.250605.031.A3,ra_modelo_cargado,alzados,primera,ok,1275.073,archivo_descargado
+2026-12-06T22:09:14.870211,20261206-220830,release,android BP2A.250605.031.A3,ra_ruta_modelo,alzados,repetida,ok,7.386,archivo_descargado
+2026-12-06T22:09:14.882028,20261206-220830,release,android BP2A.250605.031.A3,ra_visor_montado,alzados,repetida,ok,19.141,archivo_descargado
+2026-12-06T22:09:15.709878,20261206-220830,release,android BP2A.250605.031.A3,ra_ruta_modelo,alzados,repetida,ok,8.842,archivo_descargado
+2026-12-06T22:09:15.727579,20261206-220830,release,android BP2A.250605.031.A3,ra_visor_montado,alzados,repetida,ok,26.497,archivo_descargado
+2026-12-06T22:09:17.018303,20261206-220830,release,android BP2A.250605.031.A3,ra_modelo_cargado,alzados,repetida,ok,1317.259,archivo_descargado
+2026-12-06T22:09:21.792029,20261206-220830,release,android BP2A.250605.031.A3,ra_ruta_modelo,alzados,repetida,ok,10.831,archivo_descargado
+2026-12-06T22:09:21.819045,20261206-220830,release,android BP2A.250605.031.A3,ra_visor_montado,alzados,repetida,ok,37.807,archivo_descargado
+2026-12-06T22:09:23.175768,20261206-220830,release,android BP2A.250605.031.A3,ra_modelo_cargado,alzados,repetida,ok,1394.533,archivo_descargado
+2026-12-06T22:09:31.148229,20261206-220830,release,android BP2A.250605.031.A3,ra_ruta_modelo,alzados,repetida,ok,9.471,archivo_descargado
+2026-12-06T22:09:31.156101,20261206-220830,release,android BP2A.250605.031.A3,ra_visor_montado,alzados,repetida,ok,17.372,archivo_descargado
+2026-12-06T22:09:32.566341,20261206-220830,release,android BP2A.250605.031.A3,ra_modelo_cargado,alzados,repetida,ok,1427.596,archivo_descargado
+2026-12-06T22:09:49.948637,20261206-220830,release,android BP2A.250605.031.A3,ra_ruta_modelo,alzados,repetida,ok,4.772,archivo_descargado
+2026-12-06T22:09:49.984534,20261206-220830,release,android BP2A.250605.031.A3,ra_visor_montado,alzados,repetida,ok,40.660,archivo_descargado
+2026-12-06T22:09:51.876921,20261206-220830,release,android BP2A.250605.031.A3,ra_modelo_cargado,alzados,repetida,ok,1933.123,archivo_descargado
+2026-12-06T22:09:53.297493,20261206-220830,release,android BP2A.250605.031.A3,ra_ruta_modelo,alzados,repetida,ok,12.936,archivo_descargado
+2026-12-06T22:09:53.314917,20261206-220830,release,android BP2A.250605.031.A3,ra_visor_montado,alzados,repetida,ok,30.326,archivo_descargado
+2026-12-06T22:09:55.039844,20261206-220830,release,android BP2A.250605.031.A3,ra_modelo_cargado,alzados,repetida,ok,1755.245,archivo_descargado
+2026-12-06T22:10:00.383638,20261206-220830,release,android BP2A.250605.031.A3,ra_ruta_modelo,alzados,repetida,ok,4.167,archivo_descargado
+2026-12-06T22:10:00.453403,20261206-220830,release,android BP2A.250605.031.A3,ra_visor_montado,alzados,repetida,ok,73.934,archivo_descargado
+2026-12-06T22:10:02.207017,20261206-220830,release,android BP2A.250605.031.A3,ra_modelo_cargado,alzados,repetida,ok,1827.550,archivo_descargado
+2026-12-06T22:10:04.993770,20261206-220830,release,android BP2A.250605.031.A3,ra_ruta_modelo,alzados,repetida,ok,4.380,archivo_descargado
+2026-12-06T22:10:05.001353,20261206-220830,release,android BP2A.250605.031.A3,ra_visor_montado,alzados,repetida,ok,11.984,archivo_descargado
+2026-12-06T22:10:07.100722,20261206-220830,release,android BP2A.250605.031.A3,ra_modelo_cargado,alzados,repetida,ok,2111.333,archivo_descargado
+2026-12-06T22:10:10.761325,20261206-220830,release,android BP2A.250605.031.A3,ra_ruta_modelo,alzados,repetida,ok,6.554,archivo_descargado
+2026-12-06T22:10:10.772904,20261206-220830,release,android BP2A.250605.031.A3,ra_visor_montado,alzados,repetida,ok,18.139,archivo_descargado
+2026-12-06T22:10:13.363110,20261206-220830,release,android BP2A.250605.031.A3,ra_modelo_cargado,alzados,repetida,ok,2608.379,archivo_descargado
+2026-12-06T22:10:34.915597,20261206-220830,release,android BP2A.250605.031.A3,ra_ruta_modelo,alzados,repetida,ok,5.093,archivo_descargado
+2026-12-06T22:10:34.920290,20261206-220830,release,android BP2A.250605.031.A3,ra_visor_montado,alzados,repetida,ok,9.808,archivo_descargado
+2026-12-06T22:10:38.584251,20261206-220830,release,android BP2A.250605.031.A3,ra_modelo_cargado,alzados,repetida,ok,3673.771,archivo_descargado
+2026-12-06T22:10:41.510859,20261206-220830,release,android BP2A.250605.031.A3,ra_ruta_modelo,alzados,repetida,ok,8.346,archivo_descargado
+2026-12-06T22:10:41.530190,20261206-220830,release,android BP2A.250605.031.A3,ra_visor_montado,alzados,repetida,ok,27.610,archivo_descargado
+2026-12-06T22:10:44.790014,20261206-220830,release,android BP2A.250605.031.A3,ra_modelo_cargado,alzados,repetida,ok,3287.506,archivo_descargado

@@ -1,0 +1,4 @@
+﻿Visor 3D - 2026-12-06 22:40
+Dispositivo: Xiaomi 25080RABDG, Android 16 (API 36)
+Rondas: 5  |  Aperturas por ronda y danza: 5  |  Danzas: 6
+Fallos: 0
